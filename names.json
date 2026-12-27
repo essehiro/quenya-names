@@ -1561,6 +1561,1740 @@
       "eq.0.components.1.partOfSpeech": "suf.",
       "eq.0.components.1.meaning": "ancient name suffix (usually masculine)",
       "eq.0.interpretation": "The Warrior Of Old"
+    },
+    {
+      "name": "Aaron",
+      "origin": "Hebrew name of uncertain, probably Egyptian origin; proposed meanings include “high mountain” or “exalted”.",
+      "originalMeaning": "Uncertain; traditionally associated with exaltation or highness.",
+      "equivalents": [
+        {
+          "name": "Tárion",
+          "interpretation": "The Exalted One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "tára",
+              "partOfSpeech": "adj.",
+              "meaning": "high, lofty"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ion",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic masculine name ending; aesthetic, not a literal translation"
+            }
+          ],
+          "notes": "The name’s etymology is uncertain, so this is a poetic interpretation of the traditional ‘exalted’ gloss. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/aaron",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Adam",
+      "origin": "Hebrew; traditionally connected with ’adam, “human”, and sometimes with ’adamah, “earth”.",
+      "originalMeaning": "Man; human being; traditionally associated with earth.",
+      "equivalents": [
+        {
+          "name": "Cemenion",
+          "interpretation": "Child of the Earth",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "cemen",
+              "partOfSpeech": "n.",
+              "meaning": "earth"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ion",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic masculine name ending"
+            }
+          ],
+          "notes": "A poetic rendering of the human/earth association, not a claim that the Hebrew name literally means ‘child of the earth’. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/adam",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Aidan",
+      "origin": "Irish; Anglicized form of Aodhán, a diminutive of Aodh, “fire”.",
+      "originalMeaning": "Little fire; fiery one.",
+      "equivalents": [
+        {
+          "name": "Náro",
+          "interpretation": "The Fiery One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "nár",
+              "partOfSpeech": "n.",
+              "meaning": "flame, fire"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-o",
+              "partOfSpeech": "suf.",
+              "meaning": "masculine name-forming ending"
+            }
+          ],
+          "notes": "A compact poetic name based on the Irish fire etymology. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/aidan",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Andrew",
+      "origin": "Greek; from andreios, “manly, masculine”, derived from anēr, “man”.",
+      "originalMeaning": "Manly; brave, masculine.",
+      "equivalents": [
+        {
+          "name": "Astaldatan",
+          "interpretation": "Valiant Man",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "astaldo",
+              "partOfSpeech": "adj./n.",
+              "meaning": "brave, valiant"
+            },
+            {
+              "language": "Q.",
+              "form": "atan",
+              "partOfSpeech": "n.",
+              "meaning": "man, human being"
+            }
+          ],
+          "notes": "A semantic calque of the traditional meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/andrew",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Arthur",
+      "origin": "Origin uncertain; proposed Celtic connections include “bear” and “man” or “king”.",
+      "originalMeaning": "Uncertain; often associated with the bear or a king.",
+      "equivalents": [
+        {
+          "name": "Morcoaran",
+          "interpretation": "Bear-King",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "morco",
+              "partOfSpeech": "n.",
+              "meaning": "bear"
+            },
+            {
+              "language": "Q.",
+              "form": "aran",
+              "partOfSpeech": "n.",
+              "meaning": "king"
+            }
+          ],
+          "notes": "A deliberately speculative poetic interpretation of one proposed etymology, not a settled derivation. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/arthur",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Asher",
+      "origin": "Hebrew; from a root meaning “happy” or “blessed”.",
+      "originalMeaning": "Happy; blessed.",
+      "equivalents": [
+        {
+          "name": "Alassëon",
+          "interpretation": "Son of Joy",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "alassë",
+              "partOfSpeech": "n.",
+              "meaning": "happiness, joy"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-on",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic masculine name ending"
+            }
+          ],
+          "notes": "A poetic name built from the Hebrew meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/asher",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Axel",
+      "origin": "Medieval Danish form of Absalom; Hebrew elements mean “father” and “peace”.",
+      "originalMeaning": "My father is peace.",
+      "equivalents": [
+        {
+          "name": "Atarser",
+          "interpretation": "Father of Peace",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "atar",
+              "partOfSpeech": "n.",
+              "meaning": "father"
+            },
+            {
+              "language": "Q.",
+              "form": "sérë",
+              "partOfSpeech": "n.",
+              "meaning": "peace, rest"
+            }
+          ],
+          "notes": "A direct semantic calque of the Hebrew source name. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/axel",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Caleb",
+      "origin": "Hebrew; probably related to kelev, “dog”; an alternative interpretation connects “whole” and “heart”.",
+      "originalMeaning": "Possibly “dog”; alternatively “whole-hearted”.",
+      "equivalents": [
+        {
+          "name": "Endaórë",
+          "interpretation": "Whole-Hearted",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "enda",
+              "partOfSpeech": "n.",
+              "meaning": "inner thought, heart (mental)"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-órë",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic name element referring to the inner mind"
+            }
+          ],
+          "notes": "Uses the alternative ‘whole-hearted’ interpretation; the etymology is disputed. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/caleb",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Charles",
+      "origin": "Germanic; from a word meaning “man” or “free man”.",
+      "originalMeaning": "Free man.",
+      "equivalents": [
+        {
+          "name": "Leryatan",
+          "interpretation": "Free Man",
+          "components": [
+            {
+              "language": "ᴺQ.",
+              "form": "lerya-",
+              "partOfSpeech": "v.",
+              "meaning": "to release, set free; Neo-Quenya verbal formation"
+            },
+            {
+              "language": "Q.",
+              "form": "atan",
+              "partOfSpeech": "n.",
+              "meaning": "man, human being"
+            }
+          ],
+          "notes": "A Neo-Quenya phrase-like compound; the freedom element is interpretive. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/charles",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Damian",
+      "origin": "Greek; from Damianos, related to damaō, “to tame, subdue”.",
+      "originalMeaning": "One who tames; subduer.",
+      "equivalents": [
+        {
+          "name": "Turcatan",
+          "interpretation": "Master of Strength",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "turca",
+              "partOfSpeech": "adj.",
+              "meaning": "strong, powerful"
+            },
+            {
+              "language": "Q.",
+              "form": "atan",
+              "partOfSpeech": "n.",
+              "meaning": "man, human being"
+            }
+          ],
+          "notes": "A poetic rendering of the ‘subduer’ idea rather than a strict verb-based calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/damian",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Edward",
+      "origin": "Old English; ēad, “wealth, fortune” + weard, “guard”.",
+      "originalMeaning": "Wealthy guardian; guardian of prosperity.",
+      "equivalents": [
+        {
+          "name": "Almavarno",
+          "interpretation": "Guardian of Good Fortune",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "almë",
+              "partOfSpeech": "n.",
+              "meaning": "good fortune, blessedness"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "varno",
+              "partOfSpeech": "n.",
+              "meaning": "protector, guardian; Neo-Quenya formation"
+            }
+          ],
+          "notes": "The guardian element is Neo-Quenya; the compound is a poetic calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/edward",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Ethan",
+      "origin": "Hebrew; from ’ēthān, “firm, enduring, strong”.",
+      "originalMeaning": "Firm; enduring; steadfast.",
+      "equivalents": [
+        {
+          "name": "Tulcatan",
+          "interpretation": "Steadfast Man",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "tulca",
+              "partOfSpeech": "adj.",
+              "meaning": "firm, steadfast"
+            },
+            {
+              "language": "Q.",
+              "form": "atan",
+              "partOfSpeech": "n.",
+              "meaning": "man, human being"
+            }
+          ],
+          "notes": "A close semantic calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/ethan",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Ezra",
+      "origin": "Hebrew; from ‘ezrā’, “help”.",
+      "originalMeaning": "Help; helper.",
+      "equivalents": [
+        {
+          "name": "Rehtando",
+          "interpretation": "Rescuer / Helper",
+          "components": [
+            {
+              "language": "ᴺQ.",
+              "form": "#rehta-",
+              "partOfSpeech": "v.",
+              "meaning": "to rescue, save; Neo-Quenya reconstruction"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ndo",
+              "partOfSpeech": "suf.",
+              "meaning": "agent-forming suffix"
+            }
+          ],
+          "notes": "The verb is a Neo-Quenya reconstruction; the agent formation is a poetic calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/ezra",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Finn",
+      "origin": "Irish; from Fionn, “white, fair, bright”.",
+      "originalMeaning": "Fair; bright; white.",
+      "equivalents": [
+        {
+          "name": "Vanyaron",
+          "interpretation": "The Fair One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "vanya",
+              "partOfSpeech": "adj.",
+              "meaning": "fair, beautiful"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ron",
+              "partOfSpeech": "suf.",
+              "meaning": "aesthetic masculine name ending"
+            }
+          ],
+          "notes": "A poetic name based on the Irish meaning; the ending is aesthetic. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/finn",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "George",
+      "origin": "Greek; from geōrgos, “farmer”, literally “earth-worker”.",
+      "originalMeaning": "Farmer; earth-worker.",
+      "equivalents": [
+        {
+          "name": "Cemendur",
+          "interpretation": "Earth-Worker",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "cemen",
+              "partOfSpeech": "n.",
+              "meaning": "earth"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-dur",
+              "partOfSpeech": "suf.",
+              "meaning": "agent/person element used poetically"
+            }
+          ],
+          "notes": "A transparent poetic compound; the agent ending is Neo-Quenya. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/george",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Hugo",
+      "origin": "Germanic; from a name element meaning “mind, spirit, thought”.",
+      "originalMeaning": "Mind; spirit; intellect.",
+      "equivalents": [
+        {
+          "name": "Sanwion",
+          "interpretation": "Child of Thought",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "sanwë",
+              "partOfSpeech": "n.",
+              "meaning": "thought"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ion",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic masculine name ending"
+            }
+          ],
+          "notes": "A poetic interpretation of the Germanic name element. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/hugo",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Isaac",
+      "origin": "Hebrew; from Yitzchaq, “he will laugh” or “he laughs”.",
+      "originalMeaning": "He laughs; laughter.",
+      "equivalents": [
+        {
+          "name": "Lalindo",
+          "interpretation": "The Laughing One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "lala-",
+              "partOfSpeech": "v.",
+              "meaning": "to laugh"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ndo",
+              "partOfSpeech": "suf.",
+              "meaning": "agent-forming suffix"
+            }
+          ],
+          "notes": "Built from Tolkien’s Quenya verb lala- ‘to laugh’; the agent form is a Neo-Quenya name formation. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/isaac",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Jacob",
+      "origin": "Hebrew; traditionally interpreted as “heel-holder” or “supplanter”.",
+      "originalMeaning": "Heel-holder; supplanter.",
+      "equivalents": [
+        {
+          "name": "Telcontar",
+          "interpretation": "Strider",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "telco",
+              "partOfSpeech": "n.",
+              "meaning": "leg, stem"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ntar",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic agent/name ending"
+            }
+          ],
+          "notes": "A loose poetic interpretation of the traditional heel-related explanation, not a literal reconstruction. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/jacob",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "James",
+      "origin": "English form of Jacob, ultimately from Hebrew Ya‘aqov.",
+      "originalMeaning": "Traditionally “heel-holder” or “supplanter”.",
+      "equivalents": [
+        {
+          "name": "Telcontar",
+          "interpretation": "Strider",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "telco",
+              "partOfSpeech": "n.",
+              "meaning": "leg, stem"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ntar",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic agent/name ending"
+            }
+          ],
+          "notes": "Shares the traditional name history and poetic interpretation of Jacob. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/james",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Jason",
+      "origin": "Greek; from Iásōn, related to iasthai, “to heal”.",
+      "originalMeaning": "Healer.",
+      "equivalents": [
+        {
+          "name": "Envindo",
+          "interpretation": "Healer",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "envinyata-",
+              "partOfSpeech": "v.",
+              "meaning": "to renew, heal"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ndo",
+              "partOfSpeech": "suf.",
+              "meaning": "agent-forming suffix"
+            }
+          ],
+          "notes": "The form is a Neo-Quenya agent name based on a renewal/healing verb. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/jason",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Jonathan",
+      "origin": "Hebrew; Yehonatan, “Yahweh has given”.",
+      "originalMeaning": "God has given; gift of God.",
+      "equivalents": [
+        {
+          "name": "Eruanna",
+          "interpretation": "Gift of God",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God"
+            },
+            {
+              "language": "Q.",
+              "form": "anna",
+              "partOfSpeech": "n.",
+              "meaning": "gift"
+            }
+          ],
+          "notes": "A concise semantic calque of the Hebrew meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/jonathan",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Joseph",
+      "origin": "Hebrew; Yosef, “he will add” or “may he add”.",
+      "originalMeaning": "He will add; may God increase.",
+      "equivalents": [
+        {
+          "name": "Eruamë",
+          "interpretation": "God’s Increase",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "amë",
+              "partOfSpeech": "n.",
+              "meaning": "increase, addition; Neo-Quenya formation"
+            }
+          ],
+          "notes": "A poetic interpretation of the traditional meaning; the second element is Neo-Quenya. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/joseph",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Leo",
+      "origin": "Latin; from leo, “lion”.",
+      "originalMeaning": "Lion.",
+      "equivalents": [
+        {
+          "name": "Rávo",
+          "interpretation": "Lion",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "rávë",
+              "partOfSpeech": "n.",
+              "meaning": "lion; poetic name-form shortened"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-o",
+              "partOfSpeech": "suf.",
+              "meaning": "aesthetic masculine ending"
+            }
+          ],
+          "notes": "A short, name-like adaptation of the Quenya lion word; the final form is poetic. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/leo",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Leon",
+      "origin": "Greek/Latin name form related to “lion”.",
+      "originalMeaning": "Lion.",
+      "equivalents": [
+        {
+          "name": "Rávo",
+          "interpretation": "Lion",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "rávë",
+              "partOfSpeech": "n.",
+              "meaning": "lion; poetic name-form shortened"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-o",
+              "partOfSpeech": "suf.",
+              "meaning": "aesthetic masculine ending"
+            }
+          ],
+          "notes": "A poetic adaptation of the Quenya lion word. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/leon",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Matthew",
+      "origin": "Hebrew Mattithiah, via Greek Matthaios; “gift of Yahweh”.",
+      "originalMeaning": "Gift of God.",
+      "equivalents": [
+        {
+          "name": "Eruanna",
+          "interpretation": "Gift of God",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God"
+            },
+            {
+              "language": "Q.",
+              "form": "anna",
+              "partOfSpeech": "n.",
+              "meaning": "gift"
+            }
+          ],
+          "notes": "A semantic calque of the Hebrew source meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/matthew",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Max",
+      "origin": "Short form of Maximilian or Maximus; Latin maximus, “greatest”.",
+      "originalMeaning": "The greatest; greatest one.",
+      "equivalents": [
+        {
+          "name": "Araturo",
+          "interpretation": "Noble One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "arata",
+              "partOfSpeech": "adj.",
+              "meaning": "noble, exalted"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-uro",
+              "partOfSpeech": "suf.",
+              "meaning": "aesthetic masculine name ending"
+            }
+          ],
+          "notes": "A poetic rendering of greatness through nobility; the ending is aesthetic. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/max",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Nathan",
+      "origin": "Hebrew; from Natan, “he gave”.",
+      "originalMeaning": "He gave; gift.",
+      "equivalents": [
+        {
+          "name": "Annaion",
+          "interpretation": "Gifted One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "anna",
+              "partOfSpeech": "n.",
+              "meaning": "gift"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ion",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic masculine name ending"
+            }
+          ],
+          "notes": "A poetic nominal rendering of the ‘he gave’ meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/nathan",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Noah",
+      "origin": "Hebrew; from Noach, traditionally “rest” or “comfort”.",
+      "originalMeaning": "Rest; comfort.",
+      "equivalents": [
+        {
+          "name": "Serondo",
+          "interpretation": "Man of Peace",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "sérë",
+              "partOfSpeech": "n.",
+              "meaning": "peace, rest"
+            },
+            {
+              "language": "Q.",
+              "form": "ondo",
+              "partOfSpeech": "n.",
+              "meaning": "stone; used here only as an aesthetic ending"
+            }
+          ],
+          "notes": "A poetic name based on the ‘rest’ interpretation; the ending is aesthetic, not semantic. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/noah",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Oliver",
+      "origin": "Medieval form associated with Olivier; possibly related to Latin oliva, “olive”, or Germanic Alfihar.",
+      "originalMeaning": "Possibly olive tree; origin debated.",
+      "equivalents": [
+        {
+          "name": "Aldaron",
+          "interpretation": "Lord of Trees",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "alda",
+              "partOfSpeech": "n.",
+              "meaning": "tree"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ron",
+              "partOfSpeech": "suf.",
+              "meaning": "aesthetic name ending"
+            }
+          ],
+          "notes": "The etymology is debated; this is a poetic tree-associated interpretation, not a certain translation. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/oliver",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Oscar",
+      "origin": "Irish; from Old Irish elements often interpreted as “deer” and “friend/lover”.",
+      "originalMeaning": "Deer-friend.",
+      "equivalents": [
+        {
+          "name": "Roccondil",
+          "interpretation": "Horse-Friend",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "rocco",
+              "partOfSpeech": "n.",
+              "meaning": "horse"
+            },
+            {
+              "language": "Q.",
+              "form": "-(n)dil",
+              "partOfSpeech": "suf.",
+              "meaning": "friend, devoted one"
+            }
+          ],
+          "notes": "This uses the meaningful friend-suffix -(n)dil, but substitutes a horse image for the uncertain deer element; a poetic adaptation, not a literal calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/oscar",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Peter",
+      "origin": "Greek Petros, “stone”, from petra, “rock”.",
+      "originalMeaning": "Rock; stone.",
+      "equivalents": [
+        {
+          "name": "Ondo",
+          "interpretation": "Stone",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "ondo",
+              "partOfSpeech": "n.",
+              "meaning": "stone, rock"
+            }
+          ],
+          "notes": "A direct semantic calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/peter",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Raphael",
+      "origin": "Hebrew; Rafa’el, “God heals”.",
+      "originalMeaning": "God heals; divine healer.",
+      "equivalents": [
+        {
+          "name": "Eruenvindo",
+          "interpretation": "God-Healer",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God"
+            },
+            {
+              "language": "Q.",
+              "form": "envinyata-",
+              "partOfSpeech": "v.",
+              "meaning": "to renew, heal"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ndo",
+              "partOfSpeech": "suf.",
+              "meaning": "agent-forming suffix"
+            }
+          ],
+          "notes": "A Neo-Quenya compound expressing divine healing. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/raphael",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Richard",
+      "origin": "Germanic; ric, “ruler, power” + hard, “brave, hardy”.",
+      "originalMeaning": "Brave ruler; powerful and hardy.",
+      "equivalents": [
+        {
+          "name": "Astaldoaran",
+          "interpretation": "Valiant King",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "astaldo",
+              "partOfSpeech": "adj./n.",
+              "meaning": "brave, valiant"
+            },
+            {
+              "language": "Q.",
+              "form": "aran",
+              "partOfSpeech": "n.",
+              "meaning": "king"
+            }
+          ],
+          "notes": "A semantic calque of the traditional Germanic interpretation. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/richard",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Thomas",
+      "origin": "Aramaic; from תאומא (t’omā), “twin”.",
+      "originalMeaning": "Twin.",
+      "equivalents": [
+        {
+          "name": "Attúvo",
+          "interpretation": "Twin",
+          "components": [
+            {
+              "language": "ᴺQ.",
+              "form": "attu",
+              "partOfSpeech": "n.",
+              "meaning": "two; Neo-Quenya formation"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-vo",
+              "partOfSpeech": "suf.",
+              "meaning": "aesthetic name ending"
+            }
+          ],
+          "notes": "A Neo-Quenya poetic formation based on the idea of twinning; not an attested Quenya word. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/thomas",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Tobias",
+      "origin": "Greek form of Tobiah; Hebrew meaning “Yahweh is good”.",
+      "originalMeaning": "God is good.",
+      "equivalents": [
+        {
+          "name": "Erumára",
+          "interpretation": "God is Good",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God"
+            },
+            {
+              "language": "Q.",
+              "form": "mára",
+              "partOfSpeech": "adj.",
+              "meaning": "good"
+            }
+          ],
+          "notes": "A straightforward semantic calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/tobias",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Vincent",
+      "origin": "Latin Vincentius, from vincere, “to conquer”.",
+      "originalMeaning": "Conquering; victorious.",
+      "equivalents": [
+        {
+          "name": "Turcatar",
+          "interpretation": "Victorious One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "turca",
+              "partOfSpeech": "adj.",
+              "meaning": "strong, powerful"
+            },
+            {
+              "language": "Q.",
+              "form": "atar",
+              "partOfSpeech": "n.",
+              "meaning": "father; used here only as an aesthetic ending"
+            }
+          ],
+          "notes": "Poetic rendering of victory/strength; the ending is aesthetic and not semantic. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/vincent",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Walter",
+      "origin": "Germanic; wald, “rule, power” + heri, “army”.",
+      "originalMeaning": "Ruler of the army; powerful warrior.",
+      "equivalents": [
+        {
+          "name": "Turcahosto",
+          "interpretation": "Mighty Commander",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "turca",
+              "partOfSpeech": "adj.",
+              "meaning": "strong, powerful"
+            },
+            {
+              "language": "Q.",
+              "form": "hesto",
+              "partOfSpeech": "n.",
+              "meaning": "captain"
+            }
+          ],
+          "notes": "A poetic semantic adaptation of the Germanic elements. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/walter",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Benedict",
+      "origin": "Latin Benedictus, “blessed”.",
+      "originalMeaning": "Blessed.",
+      "equivalents": [
+        {
+          "name": "Aistano",
+          "interpretation": "The Blessed One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "aistana",
+              "partOfSpeech": "adj.",
+              "meaning": "blessed"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-o",
+              "partOfSpeech": "suf.",
+              "meaning": "aesthetic masculine name ending"
+            }
+          ],
+          "notes": "Uses the Quenya adjective ‘blessed’ with a poetic name ending. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/benedict",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Bruno",
+      "origin": "Germanic; from brun, “brown”.",
+      "originalMeaning": "Brown; dark-haired.",
+      "equivalents": [
+        {
+          "name": "Mornion",
+          "interpretation": "Son of Darkness",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "morë",
+              "partOfSpeech": "adj.",
+              "meaning": "dark"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ion",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic masculine name ending"
+            }
+          ],
+          "notes": "A poetic colour association; not a literal compound for ‘brown’. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/bruno",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Jonah",
+      "origin": "Hebrew Yonah, “dove”.",
+      "originalMeaning": "Dove.",
+      "equivalents": [
+        {
+          "name": "Cúon",
+          "interpretation": "Dove-like One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "cú",
+              "partOfSpeech": "n.",
+              "meaning": "dove"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-on",
+              "partOfSpeech": "suf.",
+              "meaning": "aesthetic masculine name ending"
+            }
+          ],
+          "notes": "A poetic name based on the Hebrew meaning; the ending is aesthetic. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/jonah",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Stephen",
+      "origin": "Greek Stephanos, “crown, wreath”.",
+      "originalMeaning": "Crowned; crown.",
+      "equivalents": [
+        {
+          "name": "Arcastar",
+          "interpretation": "Crowned One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "arcas",
+              "partOfSpeech": "n.",
+              "meaning": "crown"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-tar",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic agent/name ending"
+            }
+          ],
+          "notes": "Based on Quenya arcas ‘crown’; the final formation is Neo-Quenya. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/stephen",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Patrick",
+      "origin": "Latin Patricius, “nobleman”, from patrician.",
+      "originalMeaning": "Nobleman; of noble birth.",
+      "equivalents": [
+        {
+          "name": "Aratano",
+          "interpretation": "Noble Man",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "arata",
+              "partOfSpeech": "adj.",
+              "meaning": "noble, exalted"
+            },
+            {
+              "language": "Q.",
+              "form": "atan",
+              "partOfSpeech": "n.",
+              "meaning": "man, human being"
+            }
+          ],
+          "notes": "A semantic calque of the Latin-derived meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/patrick",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Silas",
+      "origin": "Possibly a form of Silvanus, related to Latin silva, “forest”; origin uncertain.",
+      "originalMeaning": "Possibly “of the forest”; uncertain.",
+      "equivalents": [
+        {
+          "name": "Taurion",
+          "interpretation": "Child of the Forest",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "taurë",
+              "partOfSpeech": "n.",
+              "meaning": "forest, great wood"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ion",
+              "partOfSpeech": "suf.",
+              "meaning": "poetic masculine name ending"
+            }
+          ],
+          "notes": "The name’s origin is uncertain; this uses the proposed forest association. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/silas",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Rowan",
+      "origin": "Irish surname/name from Ó Ruadháin, related to ruadh, “red”; also the name of a tree.",
+      "originalMeaning": "Red; rowan tree.",
+      "equivalents": [
+        {
+          "name": "Carmalion",
+          "interpretation": "Red-Gold One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "carma",
+              "partOfSpeech": "n.",
+              "meaning": "red dye; colour association"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-lion",
+              "partOfSpeech": "suf.",
+              "meaning": "aesthetic name ending"
+            }
+          ],
+          "notes": "A poetic colour interpretation; the name’s separate tree association is not represented. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/rowan",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Abel",
+      "origin": "Hebrew Hevel, “breath” or “vapour”.",
+      "originalMeaning": "Breath; vapour.",
+      "equivalents": [
+        {
+          "name": "Súlië",
+          "interpretation": "Breath",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "súlë",
+              "partOfSpeech": "n.",
+              "meaning": "breath, spirit-breath"
+            }
+          ],
+          "notes": "A direct semantic rendering using Quenya súlë. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/abel",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Amos",
+      "origin": "Hebrew; from a root meaning “to carry” or “to bear a burden”.",
+      "originalMeaning": "Borne; burden-bearer.",
+      "equivalents": [
+        {
+          "name": "Colindo",
+          "interpretation": "Bearer",
+          "components": [
+            {
+              "language": "ᴺQ.",
+              "form": "col-",
+              "partOfSpeech": "v.",
+              "meaning": "to bear, carry"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ndo",
+              "partOfSpeech": "suf.",
+              "meaning": "agent-forming suffix"
+            }
+          ],
+          "notes": "A Neo-Quenya agent formation based on the carrying/bearing sense. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/amos",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Gideon",
+      "origin": "Hebrew; traditionally connected with gada‘, “to cut down, hew”.",
+      "originalMeaning": "One who cuts down; hewer.",
+      "equivalents": [
+        {
+          "name": "Cirtando",
+          "interpretation": "The Cutter",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "cir-",
+              "partOfSpeech": "v.",
+              "meaning": "to cut"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ndo",
+              "partOfSpeech": "suf.",
+              "meaning": "agent-forming suffix"
+            }
+          ],
+          "notes": "A Neo-Quenya agent name based on the Quenya verb ‘to cut’. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/gideon",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Harold",
+      "origin": "Old English Hereweald; here, “army” + weald, “ruler”.",
+      "originalMeaning": "Army ruler; commander.",
+      "equivalents": [
+        {
+          "name": "Hossëaran",
+          "interpretation": "Army-King",
+          "components": [
+            {
+              "language": "ᴺQ.",
+              "form": "hossë",
+              "partOfSpeech": "n.",
+              "meaning": "army; Neo-Quenya formation"
+            },
+            {
+              "language": "Q.",
+              "form": "aran",
+              "partOfSpeech": "n.",
+              "meaning": "king"
+            }
+          ],
+          "notes": "A poetic compound; the army element is Neo-Quenya. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/harold",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Hector",
+      "origin": "Greek Hektōr, related to echein, “to hold, possess”.",
+      "originalMeaning": "Holder; steadfast defender (traditional interpretation).",
+      "equivalents": [
+        {
+          "name": "Tulcavarno",
+          "interpretation": "Steadfast Protector",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "tulca",
+              "partOfSpeech": "adj.",
+              "meaning": "firm, steadfast"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "varno",
+              "partOfSpeech": "n.",
+              "meaning": "protector, guardian; Neo-Quenya formation"
+            }
+          ],
+          "notes": "A poetic interpretation of the traditional ‘holder/defender’ sense. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/hector",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Jerome",
+      "origin": "Greek Hieronymos, “sacred name”.",
+      "originalMeaning": "Holy name.",
+      "equivalents": [
+        {
+          "name": "Ainassë",
+          "interpretation": "Holiness",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "aina",
+              "partOfSpeech": "adj.",
+              "meaning": "holy"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ssë",
+              "partOfSpeech": "suf.",
+              "meaning": "abstract/place-like poetic ending"
+            }
+          ],
+          "notes": "A poetic abstraction of the Greek elements; not a literal personal-name calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/jerome",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Anna",
+      "origin": "Hebrew Hannah, from Channah, “grace, favour”.",
+      "originalMeaning": "Grace; favour.",
+      "equivalents": [
+        {
+          "name": "Lissiel",
+          "interpretation": "Daughter of Grace",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "lissë",
+              "partOfSpeech": "adj./n.",
+              "meaning": "sweet, gracious"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "suf.",
+              "meaning": "daughter of"
+            }
+          ],
+          "notes": "A poetic feminine name built from the Quenya word for sweetness/graciousness. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/anna",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Aurora",
+      "origin": "Latin aurora, “dawn”.",
+      "originalMeaning": "Dawn.",
+      "equivalents": [
+        {
+          "name": "Ariniel",
+          "interpretation": "Daughter of Dawn",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "arin",
+              "partOfSpeech": "n.",
+              "meaning": "morning; dawn"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "suf.",
+              "meaning": "daughter of"
+            }
+          ],
+          "notes": "A poetic feminine calque of the Latin meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/aurora",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Clara",
+      "origin": "Latin clarus, “clear, bright, famous”.",
+      "originalMeaning": "Clear; bright; renowned.",
+      "equivalents": [
+        {
+          "name": "Calassiel",
+          "interpretation": "Daughter of Light",
+          "components": [
+            {
+              "language": "ᴺQ.",
+              "form": "cala",
+              "partOfSpeech": "n.",
+              "meaning": "light; Neo-Quenya form"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "suf.",
+              "meaning": "daughter of"
+            }
+          ],
+          "notes": "A poetic interpretation of brightness; the light element is Neo-Quenya. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/clara",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Diana",
+      "origin": "Latin; name of the Roman goddess, related to divus, “divine”.",
+      "originalMeaning": "Divine; heavenly.",
+      "equivalents": [
+        {
+          "name": "Ainiel",
+          "interpretation": "Daughter of the Holy",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "aina",
+              "partOfSpeech": "adj.",
+              "meaning": "holy"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "suf.",
+              "meaning": "daughter of"
+            }
+          ],
+          "notes": "A poetic feminine rendering of the divine association. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/diana",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Emma",
+      "origin": "Germanic; from ermen, “whole, universal”.",
+      "originalMeaning": "Whole; universal.",
+      "equivalents": [
+        {
+          "name": "Ilúviel",
+          "interpretation": "Daughter of Allness",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "ilúvë",
+              "partOfSpeech": "n.",
+              "meaning": "the whole, allness"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "suf.",
+              "meaning": "daughter of"
+            }
+          ],
+          "notes": "A poetic interpretation of the Germanic ‘whole’ element. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/emma",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Esther",
+      "origin": "Persian origin often proposed; possibly “star”, though the etymology is debated.",
+      "originalMeaning": "Possibly star; uncertain.",
+      "equivalents": [
+        {
+          "name": "Eleniel",
+          "interpretation": "Daughter of a Star",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "elen",
+              "partOfSpeech": "n.",
+              "meaning": "star"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "suf.",
+              "meaning": "daughter of"
+            }
+          ],
+          "notes": "Uses the traditional ‘star’ interpretation, while acknowledging the uncertain etymology. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/esther",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Grace",
+      "origin": "English virtue name, from Latin gratia, “favour, grace”.",
+      "originalMeaning": "Grace; favour; graciousness.",
+      "equivalents": [
+        {
+          "name": "Lissiel",
+          "interpretation": "Daughter of Grace",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "lissë",
+              "partOfSpeech": "adj./n.",
+              "meaning": "sweet, gracious"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "suf.",
+              "meaning": "daughter of"
+            }
+          ],
+          "notes": "A poetic feminine calque of the virtue-name meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/grace",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
+    },
+    {
+      "name": "Hannah",
+      "origin": "Hebrew Channah, “grace, favour”.",
+      "originalMeaning": "Grace; favour.",
+      "equivalents": [
+        {
+          "name": "Lissiel",
+          "interpretation": "Daughter of Grace",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "lissë",
+              "partOfSpeech": "adj./n.",
+              "meaning": "sweet, gracious"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "suf.",
+              "meaning": "daughter of"
+            }
+          ],
+          "notes": "A poetic feminine calque of the Hebrew meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/hannah",
+        "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
+      }
     }
   ]
 }

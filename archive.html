@@ -7,7 +7,6 @@
 <style>
 @import url('https://fonts.cdnfonts.com/css/aniron');
 @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&display=swap');
-
 :root {
   --night: #071326;
   --night-light: #102747;
@@ -20,13 +19,9 @@
   --line: rgba(198, 169, 107, 0.28);
   --green: #a8c9a9;
 }
-
 * { box-sizing: border-box; }
-
 body {
-  margin: 0;
-  min-height: 100vh;
-  color: var(--text);
+  margin: 0; min-height: 100vh; color: var(--text);
   font-family: 'EB Garamond', Georgia, serif;
   background-color: var(--night);
   background-image:
@@ -36,139 +31,52 @@ body {
     radial-gradient(1px 1px at 88% 63%, rgba(226,208,163,.7) 50%, transparent 100%),
     radial-gradient(1px 1px at 48% 82%, rgba(255,255,255,.65) 50%, transparent 100%),
     linear-gradient(145deg, #071326 0%, #0b1c35 48%, #102747 100%);
-  background-attachment: fixed;
-  font-size: 16px;
-  line-height: 1.65;
+  background-attachment: fixed; font-size: 16px; line-height: 1.55;
 }
-
 header {
-  min-height: 112px;
-  padding: 20px 34px;
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  border-bottom: 1px solid var(--line);
-  background: rgba(5, 16, 32, 0.82);
-  box-shadow: 0 8px 30px rgba(0,0,0,.18);
+  min-height: 112px; padding: 20px 34px; display: flex; align-items: center;
+  gap: 20px; border-bottom: 1px solid var(--line);
+  background: rgba(5, 16, 32, 0.82); box-shadow: 0 8px 30px rgba(0,0,0,.18);
 }
-
-.brand-logo {
-  display: block;
-  width: 76px;
-  height: 76px;
-  object-fit: contain;
-  flex: 0 0 auto;
-}
-
-.brand-copy h1 {
-  margin: 0 0 7px;
-  color: var(--gold-light);
-  font-family: 'Aniron', Georgia, serif;
-  font-size: 25px;
-  font-weight: normal;
-  letter-spacing: 1px;
-}
-
-.brand-copy p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 15px;
-}
-
-main {
-  max-width: 1800px;
-  margin: 0 auto;
-  padding: 22px 18px;
-}
-
-.toolbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-bottom: 10px;
-}
-
-button {
-  font: 15px 'EB Garamond', Georgia, serif;
-  border: 1px solid rgba(226,208,163,.25);
-  border-radius: 6px;
-  padding: 10px 15px;
-  background: #8d7447;
-  color: #fffaf0;
-  cursor: pointer;
-  transition: background .18s ease, transform .18s ease;
-}
-
+.brand-logo { display: block; width: 76px; height: 76px; object-fit: contain; flex: 0 0 auto; }
+.brand-copy h1 { margin: 0 0 7px; color: var(--gold-light); font-family: 'Aniron', Georgia, serif; font-size: 25px; font-weight: normal; letter-spacing: 1px; }
+.brand-copy p { margin: 0; color: var(--muted); font-size: 15px; }
+main { max-width: 1800px; margin: 0 auto; padding: 22px 18px; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 10px; }
+button { font: 15px 'EB Garamond', Georgia, serif; border: 1px solid rgba(226,208,163,.25); border-radius: 6px; padding: 10px 15px; background: #8d7447; color: #fffaf0; cursor: pointer; transition: background .18s ease, transform .18s ease; }
 button:hover { background: #a58a58; transform: translateY(-1px); }
 button:disabled { opacity: .55; cursor: wait; transform: none; }
-
-.status {
-  min-height: 22px;
-  color: var(--green);
-  font-size: 14px;
-}
-
-.search-row {
-  margin: 0 0 14px;
-}
-
-.search-input {
-  width: min(100%, 300px);
-  padding: 8px 11px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  outline: none;
-  background: rgba(15, 34, 60, .9);
-  color: var(--text);
-  font: 15px 'EB Garamond', Georgia, serif;
-}
-
+.status { min-height: 22px; color: var(--green); font-size: 14px; }
+.search-row { margin: 0 0 14px; }
+.search-input { width: min(100%, 300px); padding: 8px 11px; border: 1px solid var(--line); border-radius: 6px; outline: none; background: rgba(15, 34, 60, .9); color: var(--text); font: 15px 'EB Garamond', Georgia, serif; }
 .search-input::placeholder { color: var(--muted); }
 .search-input:focus { border-color: var(--gold); }
 .search-input:disabled { opacity: .55; }
-
-.grid-wrap {
-  width: 100%;
-  overflow-x: auto;
-  padding-bottom: 4px;
-}
-
-.name-grid {
-  display: grid;
-  grid-template-columns: repeat(8, minmax(0, 1fr));
-  gap: 7px;
-  min-width: 720px;
-}
-
-.name-card {
-  min-height: 38px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 5px 4px;
-  text-align: center;
-  overflow-wrap: anywhere;
-  background: rgba(15, 34, 60, .88);
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  color: var(--gold-light);
-  font-size: 14px;
-  line-height: 1.15;
-  font-weight: 500;
-}
-
-.message {
-  grid-column: 1 / -1;
-  padding: 22px;
-  text-align: center;
-  color: var(--muted);
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-}
-
+.grid-wrap { width: 100%; overflow-x: auto; padding-bottom: 4px; }
+.name-grid { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 7px; min-width: 720px; }
+.name-card { min-height: 38px; display: flex; align-items: center; justify-content: center; padding: 5px 4px; text-align: center; overflow-wrap: anywhere; background: rgba(15, 34, 60, .88); border: 1px solid var(--line); border-radius: 5px; color: var(--gold-light); font-size: 14px; line-height: 1.15; font-weight: 500; }
+.name-card:hover, .name-card:focus-visible, .name-card[aria-pressed="true"] { background: var(--panel-light); border-color: var(--gold); color: #fff2ce; outline: none; }
+.message { grid-column: 1 / -1; padding: 22px; text-align: center; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.details-panel { display: none; margin: 0 0 18px; padding: 20px 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 9px; box-shadow: 0 12px 30px rgba(0,0,0,.18); }
+.details-panel.open { display: block; }
+.details-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.details-title { margin: 0; color: var(--gold-light); font-size: 28px; font-weight: 500; line-height: 1.2; }
+.details-origin { margin: 8px 0 0; color: var(--muted); }
+.close-details { flex: 0 0 auto; padding: 5px 10px; background: transparent; border-color: var(--line); color: var(--gold-light); }
+.detail-section { margin-top: 17px; padding-top: 13px; border-top: 1px solid var(--line); }
+.detail-section h3 { margin: 0 0 7px; color: var(--gold); font-size: 17px; font-weight: 600; }
+.detail-section p { margin: 4px 0; }
+.equivalent { margin: 12px 0; padding: 12px 14px; background: rgba(7,19,38,.48); border: 1px solid rgba(198,169,107,.16); border-radius: 7px; }
+.equivalent h4 { margin: 0; color: var(--gold-light); font-size: 22px; font-weight: 500; }
+.interpretation { margin: 2px 0 9px; color: var(--green); font-style: italic; }
+.components { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; }
+.components th, .components td { padding: 6px 8px; border-bottom: 1px solid rgba(198,169,107,.15); text-align: left; vertical-align: top; }
+.components th { color: var(--gold); font-weight: 600; }
+.component-form { color: var(--gold-light); }
+.notes { margin-top: 9px !important; color: var(--muted); font-style: italic; }
+.sources a { color: var(--gold-light); text-decoration-color: var(--gold); margin-right: 12px; }
+.sources a:hover { color: #fff2ce; }
+.disclaimer { margin-top: 18px; color: var(--muted); font-size: 14px; }
 @media (max-width: 600px) {
   header { min-height: 88px; padding: 12px 16px; gap: 12px; }
   .brand-logo { width: 52px; height: 52px; }
@@ -179,18 +87,18 @@ button:disabled { opacity: .55; cursor: wait; transform: none; }
   .status { font-size: 12px; }
   .name-grid { gap: 6px; }
   .name-card { min-height: 34px; font-size: 13px; }
+  .details-panel { padding: 15px 13px; }
+  .details-title { font-size: 24px; }
+  .components { font-size: 12px; }
+  .components th, .components td { padding: 5px 4px; }
 }
 </style>
 </head>
 <body>
 <header>
   <img class="brand-logo" src="tengwar-logo.png" alt="Essehíro Tengwar logo">
-  <div class="brand-copy">
-    <h1>Essehíro</h1>
-    <p>Quenya Name Archive</p>
-  </div>
+  <div class="brand-copy"><h1>Essehíro</h1><p>Quenya Name Archive</p></div>
 </header>
-
 <main>
   <div class="toolbar">
     <button id="loadGitHub" type="button">Load names from GitHub</button>
@@ -199,13 +107,17 @@ button:disabled { opacity: .55; cursor: wait; transform: none; }
   <div class="search-row">
     <input class="search-input" id="nameSearch" type="search" placeholder="Search names…" aria-label="Search names" disabled>
   </div>
-  <div class="grid-wrap">
-    <div class="name-grid" id="nameGrid">
-      <div class="message">The names will appear here once the live database is loaded.</div>
+  <section class="details-panel" id="detailsPanel" aria-live="polite" aria-label="Name details">
+    <div class="details-top">
+      <div><h2 class="details-title" id="detailName"></h2><p class="details-origin" id="detailOrigin"></p></div>
+      <button class="close-details" id="closeDetails" type="button" aria-label="Close name details">Close ✕</button>
     </div>
-  </div>
+    <div id="detailContent"></div>
+  </section>
+  <div class="grid-wrap"><div class="name-grid" id="nameGrid">
+    <div class="message">The names will appear here once the live database is loaded.</div>
+  </div></div>
 </main>
-
 <script>
 (() => {
   const WORKER_URL = "https://essehiro-api.uwewoellner9560.workers.dev/database";
@@ -213,35 +125,150 @@ button:disabled { opacity: .55; cursor: wait; transform: none; }
   const status = document.getElementById("status");
   const nameGrid = document.getElementById("nameGrid");
   const searchInput = document.getElementById("nameSearch");
+  const detailsPanel = document.getElementById("detailsPanel");
+  const detailName = document.getElementById("detailName");
+  const detailOrigin = document.getElementById("detailOrigin");
+  const detailContent = document.getElementById("detailContent");
+  const closeDetails = document.getElementById("closeDetails");
   let editorPassword = "";
   let loadedNames = [];
+  let selectedName = null;
 
-  function setStatus(message) {
-    status.textContent = message;
+  function setStatus(message) { status.textContent = message; }
+
+  function makeSection(title) {
+    const section = document.createElement("section");
+    section.className = "detail-section";
+    const heading = document.createElement("h3");
+    heading.textContent = title;
+    section.appendChild(heading);
+    return section;
+  }
+
+  function addText(parent, text, className = "") {
+    const paragraph = document.createElement("p");
+    if (className) paragraph.className = className;
+    paragraph.textContent = text;
+    parent.appendChild(paragraph);
+    return paragraph;
+  }
+
+  function addSources(parent, sources) {
+    if (!sources || typeof sources !== "object") return;
+    const section = makeSection("Sources");
+    section.classList.add("sources");
+    let count = 0;
+    const addLink = (label, url) => {
+      if (typeof url !== "string" || !/^https?:\/\//i.test(url)) return;
+      const link = document.createElement("a");
+      link.href = url;
+      link.textContent = label;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      section.appendChild(link);
+      count++;
+    };
+    if (typeof sources.nameOrigin === "string") addLink("Name origin", sources.nameOrigin);
+    if (Array.isArray(sources.eldamo)) sources.eldamo.forEach((url, index) => addLink(`Eldamo ${index + 1}`, url));
+    if (Array.isArray(sources.other)) sources.other.forEach((url, index) => addLink(`Source ${index + 1}`, url));
+    if (count) parent.appendChild(section);
+  }
+
+  function showDetails(entry) {
+    selectedName = entry;
+    detailName.textContent = entry.name || "Unnamed";
+    detailOrigin.textContent = entry.origin ? `Origin: ${entry.origin}` : "Origin not provided.";
+    detailContent.replaceChildren();
+
+    const meaning = makeSection("Original meaning");
+    addText(meaning, entry.originalMeaning || "No original meaning has been provided.");
+    detailContent.appendChild(meaning);
+
+    const equivalentsSection = makeSection("Quenya equivalents");
+    if (Array.isArray(entry.equivalents) && entry.equivalents.length) {
+      entry.equivalents.forEach((equivalent) => {
+        const card = document.createElement("article");
+        card.className = "equivalent";
+        const title = document.createElement("h4");
+        title.textContent = equivalent.name || "Unnamed equivalent";
+        card.appendChild(title);
+        if (equivalent.interpretation) addText(card, equivalent.interpretation, "interpretation");
+        if (Array.isArray(equivalent.components) && equivalent.components.length) {
+          const table = document.createElement("table");
+          table.className = "components";
+          const thead = document.createElement("thead");
+          const headerRow = document.createElement("tr");
+          ["Form", "Type", "Meaning"].forEach(label => {
+            const th = document.createElement("th"); th.textContent = label; headerRow.appendChild(th);
+          });
+          thead.appendChild(headerRow); table.appendChild(thead);
+          const tbody = document.createElement("tbody");
+          equivalent.components.forEach(component => {
+            const row = document.createElement("tr");
+            [component.form, component.partOfSpeech, component.meaning].forEach((value, index) => {
+              const cell = document.createElement("td");
+              cell.textContent = value || "—";
+              if (index === 0) cell.className = "component-form";
+              row.appendChild(cell);
+            });
+            tbody.appendChild(row);
+          });
+          table.appendChild(tbody); card.appendChild(table);
+        }
+        if (equivalent.notes) addText(card, equivalent.notes, "notes");
+        card.appendChild(document.createElement("div"));
+        equivalentsSection.appendChild(card);
+      });
+    } else {
+      addText(equivalentsSection, "No Quenya equivalent has been added yet.");
+    }
+    detailContent.appendChild(equivalentsSection);
+
+    if (entry.notes) {
+      const notes = makeSection("Notes");
+      addText(notes, entry.notes);
+      detailContent.appendChild(notes);
+    }
+    addSources(detailContent, entry.sources);
+    detailsPanel.classList.add("open");
+    detailsPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    renderNames();
+  }
+
+  function hideDetails() {
+    selectedName = null;
+    detailsPanel.classList.remove("open");
+    renderNames();
   }
 
   function renderNames() {
     const query = searchInput.value.trim().toLocaleLowerCase();
-    const visibleNames = loadedNames.filter(name => name.toLocaleLowerCase().includes(query));
+    const visibleEntries = loadedNames.filter(entry => {
+      const name = String(entry.name || "");
+      const aliases = Array.isArray(entry.aliases) ? entry.aliases.join(" ") : "";
+      return `${name} ${aliases}`.toLocaleLowerCase().includes(query);
+    });
     nameGrid.replaceChildren();
-
-    if (visibleNames.length === 0) {
+    if (!visibleEntries.length) {
       const message = document.createElement("div");
       message.className = "message";
       message.textContent = loadedNames.length ? "No names match your search." : "No names were found in the database.";
       nameGrid.appendChild(message);
       return;
     }
-
-    for (const name of visibleNames) {
-      const card = document.createElement("div");
+    visibleEntries.forEach(entry => {
+      const card = document.createElement("button");
+      card.type = "button";
       card.className = "name-card";
-      card.textContent = name;
+      card.textContent = entry.name;
+      card.setAttribute("aria-pressed", String(selectedName === entry));
+      card.addEventListener("click", () => showDetails(entry));
       nameGrid.appendChild(card);
-    }
+    });
   }
 
   searchInput.addEventListener("input", renderNames);
+  closeDetails.addEventListener("click", hideDetails);
 
   async function loadNames() {
     if (!editorPassword) {
@@ -249,42 +276,30 @@ button:disabled { opacity: .55; cursor: wait; transform: none; }
       if (!entered) return;
       editorPassword = entered;
     }
-
     button.disabled = true;
     button.textContent = "Loading…";
     setStatus("Connecting to GitHub…");
-
     try {
       const response = await fetch(WORKER_URL, {
         method: "GET",
         headers: { "X-Editor-Password": editorPassword }
       });
-
       const result = await response.json().catch(() => ({}));
-
       if (response.status === 401) {
         editorPassword = "";
         throw new Error("The password was rejected. Click the button to try again.");
       }
-
-      if (!response.ok) {
-        throw new Error(result.error || `The Worker returned an error (${response.status}).`);
-      }
-
+      if (!response.ok) throw new Error(result.error || `The Worker returned an error (${response.status}).`);
       if (!result.database || !Array.isArray(result.database.names)) {
         throw new Error('The GitHub response does not contain a valid "names" array.');
       }
-
-      const names = result.database.names
-        .map(entry => String(entry?.name ?? "").trim())
-        .filter(Boolean)
-        .sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }));
-
-      loadedNames = names;
+      loadedNames = result.database.names
+        .filter(entry => entry && typeof entry === "object" && String(entry.name || "").trim())
+        .sort((a, b) => String(a.name).localeCompare(String(b.name), undefined, { sensitivity: "base" }));
       searchInput.disabled = false;
+      hideDetails();
       renderNames();
-
-      setStatus(`${names.length} names loaded from GitHub.`);
+      setStatus(`${loadedNames.length} names loaded from GitHub.`);
     } catch (error) {
       setStatus(error.message);
       nameGrid.replaceChildren();
@@ -297,7 +312,6 @@ button:disabled { opacity: .55; cursor: wait; transform: none; }
       button.textContent = "Load names from GitHub";
     }
   }
-
   button.addEventListener("click", loadNames);
 })();
 </script>

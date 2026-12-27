@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Essehíro · Name Archive</title>
+<style>
+@import url('https://fonts.cdnfonts.com/css/aniron');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&display=swap');
+
+:root {
+  --night: #071326;
+  --night-light: #102747;
+  --panel: rgba(15, 34, 60, 0.94);
+  --panel-light: rgba(20, 43, 73, 0.96);
+  --gold: #c6a96b;
+  --gold-light: #e2d0a3;
+  --text: #e8e5dc;
+  --muted: #aeb8c8;
+  --line: rgba(198, 169, 107, 0.28);
+  --green: #a8c9a9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  font-family: 'EB Garamond', Georgia, serif;
+  background-color: var(--night);
+  background-image:
+    radial-gradient(1px 1px at 8% 12%, rgba(255,255,255,.8) 50%, transparent 100%),
+    radial-gradient(1px 1px at 22% 38%, rgba(226,208,163,.7) 50%, transparent 100%),
+    radial-gradient(2px 2px at 76% 18%, rgba(255,255,255,.65) 50%, transparent 100%),
+    radial-gradient(1px 1px at 88% 63%, rgba(226,208,163,.7) 50%, transparent 100%),
+    radial-gradient(1px 1px at 48% 82%, rgba(255,255,255,.65) 50%, transparent 100%),
+    linear-gradient(145deg, #071326 0%, #0b1c35 48%, #102747 100%);
+  background-attachment: fixed;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+header {
+  min-height: 112px;
+  padding: 20px 34px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(5, 16, 32, 0.82);
+  box-shadow: 0 8px 30px rgba(0,0,0,.18);
+}
+
+.brand-logo {
+  display: block;
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+
+.brand-copy h1 {
+  margin: 0 0 7px;
+  color: var(--gold-light);
+  font-family: 'Aniron', Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  letter-spacing: 1px;
+}
+
+.brand-copy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+main {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 30px 24px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+button {
+  font: 15px 'EB Garamond', Georgia, serif;
+  border: 1px solid rgba(226,208,163,.25);
+  border-radius: 6px;
+  padding: 10px 15px;
+  background: #8d7447;
+  color: #fffaf0;
+  cursor: pointer;
+  transition: background .18s ease, transform .18s ease;
+}
+
+button:hover { background: #a58a58; transform: translateY(-1px); }
+button:disabled { opacity: .55; cursor: wait; transform: none; }
+
+.status {
+  min-height: 22px;
+  color: var(--green);
+  font-size: 14px;
+}
+
+.name-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.name-card {
+  min-height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 10px;
+  text-align: center;
+  overflow-wrap: anywhere;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.14);
+  color: var(--gold-light);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.message {
+  grid-column: 1 / -1;
+  padding: 22px;
+  text-align: center;
+  color: var(--muted);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+@media (max-width: 900px) {
+  .name-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  header { padding: 16px 18px; gap: 14px; }
+  .brand-logo { width: 58px; height: 58px; }
+  .brand-copy h1 { font-size: 19px; }
+  .brand-copy p { font-size: 14px; }
+  main { padding: 20px 14px; }
+  .name-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .name-card { min-height: 58px; font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <img class="brand-logo" src="tengwar-logo.png" alt="Essehíro Tengwar logo">
+  <div class="brand-copy">
+    <h1>Essehíro</h1>
+    <p>Quenya Name Archive</p>
+  </div>
+</header>
+
+<main>
+  <div class="toolbar">
+    <button id="loadGitHub" type="button">Load names from GitHub</button>
+    <div class="status" id="status" role="status" aria-live="polite">Connect to load the name archive.</div>
+  </div>
+  <div class="name-grid" id="nameGrid">
+    <div class="message">The names will appear here once the live database is loaded.</div>
+  </div>
+</main>
+
+<script>
+(() => {
+  const WORKER_URL = "https://essehiro-api.uwewoellner9560.workers.dev/database";
+  const button = document.getElementById("loadGitHub");
+  const status = document.getElementById("status");
+  const nameGrid = document.getElementById("nameGrid");
+  let editorPassword = "";
+
+  function setStatus(message) {
+    status.textContent = message;
+  }
+
+  async function loadNames() {
+    if (!editorPassword) {
+      const entered = prompt("Enter your Essehíro editor password:");
+      if (!entered) return;
+      editorPassword = entered;
+    }
+
+    button.disabled = true;
+    button.textContent = "Loading…";
+    setStatus("Connecting to GitHub…");
+
+    try {
+      const response = await fetch(WORKER_URL, {
+        method: "GET",
+        headers: { "X-Editor-Password": editorPassword }
+      });
+
+      const result = await response.json().catch(() => ({}));
+
+      if (response.status === 401) {
+        editorPassword = "";
+        throw new Error("The password was rejected. Click the button to try again.");
+      }
+
+      if (!response.ok) {
+        throw new Error(result.error || `The Worker returned an error (${response.status}).`);
+      }
+
+      if (!result.database || !Array.isArray(result.database.names)) {
+        throw new Error('The GitHub response does not contain a valid "names" array.');
+      }
+
+      const names = result.database.names
+        .map(entry => String(entry?.name ?? "").trim())
+        .filter(Boolean)
+        .sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }));
+
+      nameGrid.replaceChildren();
+
+      if (names.length === 0) {
+        const message = document.createElement("div");
+        message.className = "message";
+        message.textContent = "No names were found in the database.";
+        nameGrid.appendChild(message);
+      } else {
+        for (const name of names) {
+          const card = document.createElement("div");
+          card.className = "name-card";
+          card.textContent = name;
+          nameGrid.appendChild(card);
+        }
+      }
+
+      setStatus(`${names.length} names loaded from GitHub.`);
+    } catch (error) {
+      setStatus(error.message);
+      nameGrid.replaceChildren();
+      const message = document.createElement("div");
+      message.className = "message";
+      message.textContent = "The name archive could not be loaded. Check your connection and try again.";
+      nameGrid.appendChild(message);
+    } finally {
+      button.disabled = false;
+      button.textContent = "Load names from GitHub";
+    }
+  }
+
+  button.addEventListener("click", loadNames);
+})();
+</script>
+</body>
+</html>

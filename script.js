@@ -1,9 +1,8 @@
+
 let namesData = [];
 
 async function loadNames() {
-    if (namesData.length > 0) {
-        return namesData;
-    }
+    if (namesData.length > 0) return namesData;
 
     const response = await fetch("names.json");
     const data = await response.json();
@@ -25,17 +24,16 @@ function escapeHTML(value) {
 }
 
 
-// SOURCE DISPLAY
-function renderSources(sources, heading = "Sources") {
+// SOURCE BUTTONS
+function renderSources(sources) {
     if (!Array.isArray(sources) || sources.length === 0) {
         return "";
     }
 
     const validSources = sources.map(source => {
         if (typeof source === "string") {
-            return { title: source, url: source };
+            return { title: "Source", url: source };
         }
-
         return source;
     }).filter(source => {
         if (!source || typeof source !== "object") return false;
@@ -48,25 +46,20 @@ function renderSources(sources, heading = "Sources") {
         }
     });
 
-    if (validSources.length === 0) {
-        return "";
-    }
+    if (validSources.length === 0) return "";
 
     return `
-        <div class="source-list">
-            <strong>${escapeHTML(heading)}:</strong>
-            <ul>
-                ${validSources.map(source => `
-                    <li>
-                        <a href="${escapeHTML(source.url)}"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            ${escapeHTML(source.title || source.url)}
-                        </a>
-                    </li>
-                `).join("")}
-            </ul>
-        </div>
+        <span class="source-buttons">
+            ${validSources.map(source => `
+                <a class="source-button"
+                   href="${escapeHTML(source.url)}"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   title="${escapeHTML(source.title || "Open source")}">
+                    ${escapeHTML(source.title || "Source")}
+                </a>
+            `).join("")}
+        </span>
     `;
 }
 
@@ -78,9 +71,7 @@ document.getElementById("nameInput").addEventListener("input", async function ()
 
     suggestionsDiv.innerHTML = "";
 
-    if (!input) {
-        return;
-    }
+    if (!input) return;
 
     try {
         const names = await loadNames();
@@ -137,7 +128,10 @@ async function findName() {
 
         if (result) {
             resultDiv.innerHTML = `
-                <h2>${escapeHTML(result.name)}</h2>
+                <div class="result-title-row">
+                    <h2>${escapeHTML(result.name)}</h2>
+                    ${renderSources(result.sources)}
+                </div>
 
                 <p><strong>Origin:</strong> ${escapeHTML(result.origin)}</p>
 
@@ -145,40 +139,44 @@ async function findName() {
                     ${escapeHTML(result.originalMeaning)}
                 </p>
 
-                ${renderSources(result.sources, "Name sources")}
-
                 <h3>Quenya equivalents</h3>
 
                 ${(result.equivalents || []).map(equivalent => `
-                    <h4>${escapeHTML(equivalent.name)}</h4>
+                    <div class="equivalent-block">
 
-                    <p><em>${escapeHTML(equivalent.interpretation)}</em></p>
+                        <div class="equivalent-title-row">
+                            <h4>${escapeHTML(equivalent.name)}</h4>
+                            ${renderSources(equivalent.sources)}
+                        </div>
 
-                    <ul>
-                        ${(equivalent.components || []).map(component => `
-                            <li>
-                                <strong>
-                                    ${escapeHTML(component.language)}
-                                    ${escapeHTML(component.form)}
-                                </strong>
-                                [${escapeHTML(component.partOfSpeech)};
-                                ${escapeHTML(component.meaning)}]
-
-                                ${renderSources(component.sources, "Component source")}
-                            </li>
-                        `).join("")}
-                    </ul>
-
-                    ${equivalent.notes ? `
-                        <p><strong>Note:</strong>
-                            ${escapeHTML(equivalent.notes)}
+                        <p>
+                            <em>${escapeHTML(equivalent.interpretation)}</em>
                         </p>
-                    ` : ""}
 
-                    ${renderSources(equivalent.sources, "Equivalent sources")}
+                        <ul>
+                            ${(equivalent.components || []).map(component => `
+                                <li>
+                                    <strong>
+                                        ${escapeHTML(component.language)}
+                                        ${escapeHTML(component.form)}
+                                    </strong>
+                                    [${escapeHTML(component.partOfSpeech)};
+                                    ${escapeHTML(component.meaning)}]
+                                    ${renderSources(component.sources)}
+                                </li>
+                            `).join("")}
+                        </ul>
 
+                        ${equivalent.notes ? `
+                            <p><strong>Note:</strong>
+                                ${escapeHTML(equivalent.notes)}
+                            </p>
+                        ` : ""}
+
+                    </div>
                 `).join("")}
             `;
+
         } else {
             resultDiv.innerHTML =
                 "<p>Sorry, that name isn't in our database yet.</p>";
@@ -189,7 +187,6 @@ async function findName() {
         console.error(error);
     }
 }
-
 
 
 // GOOGLE FORMS SUBMISSION

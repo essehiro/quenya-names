@@ -1,10 +1,88 @@
-
 let namesData = [];
+
+
+// ========================================
+// TENGWAR INITIALISATION
+// ========================================
+
+let quenyaMode = null;
+let eldamarCharset = null;
+
+function initialiseTengwar() {
+    try {
+        if (typeof Glaemscribe === "undefined") {
+            throw new Error("Glæmscribe engine was not loaded.");
+        }
+
+        const manager = Glaemscribe.resource_manager;
+
+        // Load the included modes and character sets.
+        manager.load_modes();
+
+        // Access the Classical Quenya mode.
+        quenyaMode =
+            manager.loaded_modes["quenya-tengwar-classical"];
+
+        // Access the Eldamar character set.
+        eldamarCharset =
+            manager.loaded_charsets["tengwar_ds_eldamar"];
+
+        if (!quenyaMode) {
+            throw new Error("Classical Quenya mode could not be loaded.");
+        }
+
+        if (!eldamarCharset) {
+            throw new Error("Eldamar character set could not be loaded.");
+        }
+
+        console.log("Essehíro: Tengwar system initialised.");
+
+    } catch (error) {
+        console.error("Tengwar initialisation failed:", error);
+    }
+}
+
+
+// Convert a Quenya equivalent into Tengwar.
+function transcribeTengwar(text) {
+    if (!quenyaMode || !eldamarCharset || !text) {
+        return "";
+    }
+
+    try {
+        const result = quenyaMode.transcribe(text, eldamarCharset);
+
+        if (Array.isArray(result) && result[0] === true) {
+            return result[1];
+        }
+
+        console.warn("Tengwar transcription failed:", text, result);
+        return "";
+
+    } catch (error) {
+        console.error("Transcription error:", error);
+        return "";
+    }
+}
+
+
+// Initialise after the engine, charset and mode have loaded.
+initialiseTengwar();
+
+
+// ========================================
+// DATABASE
+// ========================================
 
 async function loadNames() {
     if (namesData.length > 0) return namesData;
 
     const response = await fetch("names.json");
+
+    if (!response.ok) {
+        throw new Error("Could not load names.json");
+    }
+
     const data = await response.json();
 
     namesData = data.names;
@@ -12,7 +90,10 @@ async function loadNames() {
 }
 
 
+// ========================================
 // HTML SAFETY
+// ========================================
+
 function escapeHTML(value) {
     return String(value ?? "").replace(/[&<>"']/g, character => ({
         "&": "&amp;",
@@ -24,7 +105,10 @@ function escapeHTML(value) {
 }
 
 
+// ========================================
 // SOURCE BUTTONS
+// ========================================
+
 function renderSources(sources) {
     if (!Array.isArray(sources) || sources.length === 0) {
         return "";
@@ -64,7 +148,10 @@ function renderSources(sources) {
 }
 
 
+// ========================================
 // AUTOCOMPLETE
+// ========================================
+
 document.getElementById("nameInput").addEventListener("input", async function () {
     const input = this.value.trim().toLowerCase();
     const suggestionsDiv = document.getElementById("suggestions");
@@ -104,7 +191,10 @@ document.getElementById("nameInput").addEventListener("input", async function ()
 });
 
 
+// ========================================
 // SEARCH
+// ========================================
+
 async function findName() {
     const input = document.getElementById("nameInput").value.trim();
 
@@ -141,40 +231,53 @@ async function findName() {
 
                 <h3>Quenya equivalents</h3>
 
-                ${(result.equivalents || []).map(equivalent => `
-                    <div class="equivalent-block">
+                ${(result.equivalents || []).map(equivalent => {
+                    const tengwar = transcribeTengwar(equivalent.name);
 
-                        <div class="equivalent-title-row">
-                            <h4>${escapeHTML(equivalent.name)}</h4>
-                            ${renderSources(equivalent.sources)}
-                        </div>
+                    return `
+                        <div class="equivalent-block">
 
-                        <p>
-                            <em>${escapeHTML(equivalent.interpretation)}</em>
-                        </p>
+                            <div class="equivalent-title-row">
+                                <h4>${escapeHTML(equivalent.name)}</h4>
 
-                        <ul>
-                            ${(equivalent.components || []).map(component => `
-                                <li>
-                                    <strong>
-                                        ${escapeHTML(component.language)}
-                                        ${escapeHTML(component.form)}
-                                    </strong>
-                                    [${escapeHTML(component.partOfSpeech)};
-                                    ${escapeHTML(component.meaning)}]
-                                    ${renderSources(component.sources)}
-                                </li>
-                            `).join("")}
-                        </ul>
+                                ${tengwar ? `
+                                    <span class="tengwar-display"
+                                          role="img"
+                                          aria-label="Tengwar transcription">
+                                        ${escapeHTML(tengwar)}
+                                    </span>
+                                ` : ""}
 
-                        ${equivalent.notes ? `
-                            <p><strong>Note:</strong>
-                                ${escapeHTML(equivalent.notes)}
+                                ${renderSources(equivalent.sources)}
+                            </div>
+
+                            <p>
+                                <em>${escapeHTML(equivalent.interpretation)}</em>
                             </p>
-                        ` : ""}
 
-                    </div>
-                `).join("")}
+                            <ul>
+                                ${(equivalent.components || []).map(component => `
+                                    <li>
+                                        <strong>
+                                            ${escapeHTML(component.language)}
+                                            ${escapeHTML(component.form)}
+                                        </strong>
+                                        [${escapeHTML(component.partOfSpeech)};
+                                        ${escapeHTML(component.meaning)}]
+                                        ${renderSources(component.sources)}
+                                    </li>
+                                `).join("")}
+                            </ul>
+
+                            ${equivalent.notes ? `
+                                <p><strong>Note:</strong>
+                                    ${escapeHTML(equivalent.notes)}
+                                </p>
+                            ` : ""}
+
+                        </div>
+                    `;
+                }).join("")}
             `;
 
         } else {
@@ -189,7 +292,9 @@ async function findName() {
 }
 
 
+// ========================================
 // GOOGLE FORMS SUBMISSION
+// ========================================
 
 const googleFormURL =
     "https://docs.google.com/forms/d/e/1FAIpQLSfO9x5iVDX9MZDmzyrObTdOwK9hq5aEkzemJCQUjCW2D8egkA/formResponse";

@@ -6,6 +6,34 @@
     <meta name="description" content="Essehíro is an independent reference archive of Quenya personal names, their meanings, linguistic components and sources.">
     <title>Essehíro — Quenya Name Archive</title>
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        @font-face {
+            font-family: "Tengwar Eldamar";
+            src: url("tengwar-eldamar-glaemscrafu.woff") format("woff");
+            font-display: swap;
+        }
+
+        #result .equivalent-title-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 0.35rem 0.7rem;
+        }
+
+        #result .equivalent-title-row h4 {
+            margin: 0;
+        }
+
+        .tengwar-display {
+            font-family: "Tengwar Eldamar", serif;
+            font-size: 1.35rem;
+            font-weight: normal;
+            line-height: 1.5;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    </style>
 </head>
 
 <body>
@@ -40,6 +68,7 @@
                         Is your name missing from the archive?
                         Help Essehíro grow by suggesting it below.
                     </p>
+
                     <form onsubmit="submitSuggestion(event)">
                         <label for="suggestedName">Name *</label>
                         <input
@@ -88,6 +117,7 @@
 
         <section class="search-section" aria-label="Name archive search">
             <label class="search-label" for="nameInput">SEARCH THE ARCHIVE</label>
+
             <div class="search-row">
                 <div class="search-container">
                     <input
@@ -97,6 +127,7 @@
                         autocomplete="off">
                     <div id="suggestions"></div>
                 </div>
+
                 <button
                     class="search-button"
                     type="button"
@@ -104,6 +135,7 @@
                     Search archive
                 </button>
             </div>
+
             <p class="search-hint">
                 Search by original name or available alternative spelling.
             </p>
@@ -118,7 +150,14 @@
         <p>ESSEHÍRO · AN INDEPENDENT QUENYA NAME REFERENCE PROJECT BY LIAM</p>
     </footer>
 
+    <!-- Tengwar transcription resources -->
+    <script src="glaemscribe.min.js"></script>
+    <script src="tengwar_ds_eldamar.cst.js"></script>
+    <script src="quenya-tengwar-classical.glaem.js"></script>
+
+    <!-- Main website script -->
     <script src="script.js"></script>
+
     <script>
         function toggleSuggestion() {
             const panel = document.getElementById("suggestionPanel");

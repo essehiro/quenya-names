@@ -489,7 +489,7 @@ button:disabled {
       if(key==="name"){$("editorTitle").textContent=entry.name || "New name";renderList();}
       markDirty();
     }));
-    $("recordEditor").querySelectorAll("[data-action]").forEach(el=>el.addEventListener("click",()=>handleAction(el.dataset.action,Number(el.dataset.index),Number(el.dataset.subindex))));
+    $("recordEditor").querySelectorAll("[data-action]").forEach(el=>el.addEventListener("click",()=>handleAction(el.dataset.action,Number(el.dataset.index),Number(el.dataset.subindex),Number(el.dataset.thirdindex))));
     bindNestedFields(entry);
   }
 
@@ -508,11 +508,21 @@ button:disabled {
   }
 
   function renderComponent(c,i,j){
+    const sources = arr(c.sources);
     return `<div class="component">
       <div class="item-head"><strong>Component ${j+1}</strong><button class="danger" type="button" data-action="remove-component" data-index="${i}" data-subindex="${j}">Remove</button></div>
       <div class="grid2">${field("Language",c.language,`eq.${i}.components.${j}.language`)}${field("Form",c.form,`eq.${i}.components.${j}.form`)}</div>
       <div class="grid2">${field("Part of speech",c.partOfSpeech,`eq.${i}.components.${j}.partOfSpeech`)}${field("Meaning",c.meaning,`eq.${i}.components.${j}.meaning`)}</div>
+      <div class="section-head"><h3>Component sources</h3><button class="secondary" type="button" data-action="add-component-source" data-index="${i}" data-subindex="${j}">+ Add source</button></div>
+      <div>${sources.map((source,k)=>renderComponentSource(source,i,j,k)).join("") || '<div class="empty">No component sources yet.</div>'}</div>
     </div>`;
+  }
+
+  function renderComponentSource(s,i,j,k){
+    if(typeof s==="string") return `<div class="item-card"><div class="item-head"><strong>Source ${k+1}</strong><button class="danger" data-action="remove-component-source" data-index="${i}" data-subindex="${j}" data-thirdindex="${k}" type="button">Remove</button></div>${field("Source text or URL",s,`compsource.${i}.${j}.${k}.text`)}</div>`;
+    return `<div class="item-card"><div class="item-head"><strong>Source ${k+1}</strong><button class="danger" data-action="remove-component-source" data-index="${i}" data-subindex="${j}" data-thirdindex="${k}" type="button">Remove</button></div>
+      ${field("Title / description",s.title,`compsource.${i}.${j}.${k}.title`)}
+      ${field("URL",s.url,`compsource.${i}.${j}.${k}.url`)}</div>`;
   }
 
   function renderSource(s,i){
@@ -529,7 +539,7 @@ button:disabled {
   }
 
   function bindNestedFields(entry){
-    $("recordEditor").querySelectorAll("[data-key^='eq.'],[data-key^='source.'],[data-key^='eqsource.']").forEach(el=>el.addEventListener("input",()=>{
+    $("recordEditor").querySelectorAll("[data-key^='eq.'],[data-key^='source.'],[data-key^='eqsource.'],[data-key^='compsource.']").forEach(el=>el.addEventListener("input",()=>{
       const p=el.dataset.key.split(".");
       if(p[0]==="eq"){
         const eq=entry.equivalents[Number(p[1])];
@@ -540,20 +550,27 @@ button:disabled {
         const s=entry.sources[Number(p[1])];
         if(p[2]==="text" && typeof s==="string") entry.sources[Number(p[1])]=el.value;
         else s[p[2]]=el.value;
-      }else{
+      }else if(p[0]==="eqsource"){
         const s=entry.equivalents[Number(p[1])].sources[Number(p[2])];
         if(p[3]==="text" && typeof s==="string") entry.equivalents[Number(p[1])].sources[Number(p[2])]=el.value;
         else s[p[3]]=el.value;
+      }else{
+        const component=entry.equivalents[Number(p[1])].components[Number(p[2])];
+        const s=component.sources[Number(p[3])];
+        if(p[4]==="text" && typeof s==="string") component.sources[Number(p[3])]=el.value;
+        else s[p[4]]=el.value;
       }
       markDirty();
     }));
   }
 
-  function handleAction(action,i,j){
+  function handleAction(action,i,j,k){
     const entry=database.names[selectedIndex];
     if(action==="add-equivalent") ensureArray(entry,"equivalents").push({name:"",interpretation:"",components:[]});
     if(action==="remove-equivalent" && confirm("Remove this Quenya equivalent?")) entry.equivalents.splice(i,1);
-    if(action==="add-component") ensureArray(entry.equivalents[i],"components").push({language:"Q.",form:"",partOfSpeech:"",meaning:""});
+    if(action==="add-component") ensureArray(entry.equivalents[i],"components").push({language:"Q.",form:"",partOfSpeech:"",meaning:"",sources:[]});
+    if(action==="add-component-source") ensureArray(entry.equivalents[i].components[j],"sources").push({title:"",url:""});
+    if(action==="remove-component-source" && confirm("Remove this component source?")) entry.equivalents[i].components[j].sources.splice(k,1);
     if(action==="remove-component" && confirm("Remove this component?")) entry.equivalents[i].components.splice(j,1);
     if(action==="add-source") ensureArray(entry,"sources").push({title:"",url:""});
     if(action==="remove-source" && confirm("Remove this source?")) entry.sources.splice(i,1);

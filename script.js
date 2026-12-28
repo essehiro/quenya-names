@@ -12,6 +12,65 @@ async function loadNames() {
     return namesData;
 }
 
+
+// HTML SAFETY
+function escapeHTML(value) {
+    return String(value ?? "").replace(/[&<>"']/g, character => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[character]);
+}
+
+
+// SOURCE DISPLAY
+function renderSources(sources, heading = "Sources") {
+    if (!Array.isArray(sources) || sources.length === 0) {
+        return "";
+    }
+
+    const validSources = sources.map(source => {
+        if (typeof source === "string") {
+            return { title: source, url: source };
+        }
+
+        return source;
+    }).filter(source => {
+        if (!source || typeof source !== "object") return false;
+
+        try {
+            const url = new URL(source.url);
+            return url.protocol === "https:" || url.protocol === "http:";
+        } catch {
+            return false;
+        }
+    });
+
+    if (validSources.length === 0) {
+        return "";
+    }
+
+    return `
+        <div class="source-list">
+            <strong>${escapeHTML(heading)}:</strong>
+            <ul>
+                ${validSources.map(source => `
+                    <li>
+                        <a href="${escapeHTML(source.url)}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            ${escapeHTML(source.title || source.url)}
+                        </a>
+                    </li>
+                `).join("")}
+            </ul>
+        </div>
+    `;
+}
+
+
 // AUTOCOMPLETE
 document.getElementById("nameInput").addEventListener("input", async function () {
     const input = this.value.trim().toLowerCase();
@@ -78,29 +137,51 @@ async function findName() {
 
         if (result) {
             resultDiv.innerHTML = `
-                <h2>${result.name}</h2>
-                <p><strong>Origin:</strong> ${result.origin}</p>
-                <p><strong>Original meaning:</strong> ${result.originalMeaning}</p>
+                <h2>${escapeHTML(result.name)}</h2>
+
+                <p><strong>Origin:</strong> ${escapeHTML(result.origin)}</p>
+
+                <p><strong>Original meaning:</strong>
+                    ${escapeHTML(result.originalMeaning)}
+                </p>
+
+                ${renderSources(result.sources, "Name sources")}
+
                 <h3>Quenya equivalents</h3>
 
-                ${result.equivalents.map(equivalent => `
-                    <h4>${equivalent.name}</h4>
-                    <p><em>${equivalent.interpretation}</em></p>
+                ${(result.equivalents || []).map(equivalent => `
+                    <h4>${escapeHTML(equivalent.name)}</h4>
+
+                    <p><em>${escapeHTML(equivalent.interpretation)}</em></p>
 
                     <ul>
-                        ${equivalent.components.map(component => `
+                        ${(equivalent.components || []).map(component => `
                             <li>
-                                <strong>${component.language} ${component.form}</strong>
-                                [${component.partOfSpeech}; ${component.meaning}]
+                                <strong>
+                                    ${escapeHTML(component.language)}
+                                    ${escapeHTML(component.form)}
+                                </strong>
+                                [${escapeHTML(component.partOfSpeech)};
+                                ${escapeHTML(component.meaning)}]
+
+                                ${renderSources(component.sources, "Component source")}
                             </li>
                         `).join("")}
                     </ul>
 
-                    ${equivalent.notes ? `<p><strong>Note:</strong> ${equivalent.notes}</p>` : ""}
+                    ${equivalent.notes ? `
+                        <p><strong>Note:</strong>
+                            ${escapeHTML(equivalent.notes)}
+                        </p>
+                    ` : ""}
+
+                    ${renderSources(equivalent.sources, "Equivalent sources")}
+
                 `).join("")}
             `;
         } else {
-            resultDiv.innerHTML = "<p>Sorry, that name isn't in our database yet.</p>";
+            resultDiv.innerHTML =
+                "<p>Sorry, that name isn't in our database yet.</p>";
         }
 
     } catch (error) {

@@ -14,7 +14,13 @@
               "language": "Q.",
               "form": "indo",
               "partOfSpeech": "n.",
-              "meaning": "will, resolve, inner thought"
+              "meaning": "will, resolve, inner thought",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1583596137.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -49,13 +55,25 @@
               "language": "Q.",
               "form": "vanya",
               "partOfSpeech": "adj.",
-              "meaning": "fair, beautiful"
+              "meaning": "fair, beautiful",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-1127545279.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ]
         }
@@ -81,13 +99,25 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God"
+              "meaning": "God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "raina",
               "partOfSpeech": "adj.",
-              "meaning": "smiling, gracious"
+              "meaning": "smiling, gracious",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2109368085.html"
+                }
+              ]
             },
             {
               "language": "Q.",
@@ -118,13 +148,25 @@
               "language": "Q.",
               "form": "arata",
               "partOfSpeech": "adj.",
-              "meaning": "noble, exalted, lofty"
+              "meaning": "noble, exalted, lofty",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1425282333.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ]
         }
@@ -150,13 +192,25 @@
               "language": "Q.",
               "form": "mára",
               "partOfSpeech": "adj.",
-              "meaning": "good, proper"
+              "meaning": "good, proper",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2202508353.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-llë",
               "partOfSpeech": "suf.",
-              "meaning": "feminine agent"
+              "meaning": "feminine agent",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2726901631.html"
+                }
+              ]
             }
           ]
         }
@@ -182,13 +236,25 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God"
+              "meaning": "God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "anna",
               "partOfSpeech": "n.",
-              "meaning": "gift"
+              "meaning": "gift",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3547079839.html"
+                }
+              ]
             }
           ]
         },
@@ -200,13 +266,25 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God"
+              "meaning": "God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "lissë",
               "partOfSpeech": "n.",
-              "meaning": "grace, of grace"
+              "meaning": "grace, of grace",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3872213169.html"
+                }
+              ]
             }
           ],
           "notes": "Both constructions are Tolkien-attested. Erulissë, meaning '[God's] Grace', appears in early drafts of Aia María, Tolkien's translation of the Ave Maria prayer (VT43/27–28). It is a compound of Eru 'God' and lissë² 'grace'. In later drafts, this name was replaced by Eruanna. Erulissë is attested only in the instrumental form erulissenen, meaning '[by means] of [God's] grace'."
@@ -232,13 +310,25 @@
               "language": "ᴹQ.",
               "form": "forya",
               "partOfSpeech": "adj.",
-              "meaning": "right [hand], dexter"
+              "meaning": "right [hand], dexter",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-445993293.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "son of, patronymic"
+              "meaning": "son of, patronymic",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ],
           "notes": "There are no clear Tolkien adjective-to-patronymic name constructions; treat this as a Neo-Quenya combination."
@@ -266,13 +356,25 @@
               "language": "Q.",
               "form": "súrë",
               "partOfSpeech": "n.",
-              "meaning": "wind, breeze"
+              "meaning": "wind, breeze",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-889705519.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ië",
               "partOfSpeech": "suf.",
-              "meaning": "abstract noun, adverb"
+              "meaning": "abstract noun, adverb",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-1633625561.html"
+                }
+              ]
             }
           ]
         },
@@ -284,7 +386,13 @@
               "language": "Q.",
               "form": "lindalë",
               "partOfSpeech": "n.",
-              "meaning": "music, singing, song"
+              "meaning": "music, singing, song",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1069406749.html"
+                }
+              ]
             }
           ]
         }
@@ -310,13 +418,25 @@
               "language": "Q.",
               "form": "#hlar-",
               "partOfSpeech": "v.",
-              "meaning": "to hear"
+              "meaning": "to hear",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2821188799.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "son of, patronymic"
+              "meaning": "son of, patronymic",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ]
         },
@@ -328,13 +448,25 @@
               "language": "Q.",
               "form": "#hlar-",
               "partOfSpeech": "v.",
-              "meaning": "to hear"
+              "meaning": "to hear",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2821188799.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-r(o)",
               "partOfSpeech": "agental suffix",
-              "meaning": "doer, agent"
+              "meaning": "doer, agent",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3861655215.html"
+                }
+              ]
             }
           ]
         }
@@ -364,13 +496,25 @@
               "language": "ᴹQ.",
               "form": "alma",
               "partOfSpeech": "n.",
-              "meaning": "prosperity, good fortune, wealth"
+              "meaning": "prosperity, good fortune, wealth",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1442578625.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "son of, patronymic"
+              "meaning": "son of, patronymic",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ]
         },
@@ -382,13 +526,25 @@
               "language": "Q.",
               "form": "faila",
               "partOfSpeech": "adj.",
-              "meaning": "fair-minded, just, generous"
+              "meaning": "fair-minded, just, generous",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-181310233.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ndo",
               "partOfSpeech": "suffix",
-              "meaning": "(masculine) agent"
+              "meaning": "(masculine) agent",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3334912475.html"
+                }
+              ]
             }
           ]
         }
@@ -415,13 +571,25 @@
               "language": "Q.",
               "form": "ainas (*ainass-)",
               "partOfSpeech": "n.",
-              "meaning": "hallow, fane, *shrine, holy place, sanctuary"
+              "meaning": "hallow, fane, *shrine, holy place, sanctuary",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1978498445.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-(n)dil",
               "partOfSpeech": "suf.",
-              "meaning": "friend, lover, one devoted to"
+              "meaning": "friend, lover, one devoted to",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3404386397.html"
+                }
+              ]
             }
           ]
         },
@@ -433,13 +601,25 @@
               "language": "Q.",
               "form": "ainas (*ainass-)",
               "partOfSpeech": "n.",
-              "meaning": "hallow, fane, *shrine, holy place, sanctuary"
+              "meaning": "hallow, fane, *shrine, holy place, sanctuary",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1978498445.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ion",
               "partOfSpeech": "masculine patronymic",
-              "meaning": "son of, associated with"
+              "meaning": "son of, associated with",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ]
         }
@@ -471,19 +651,37 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God"
+              "meaning": "God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "ren-",
               "partOfSpeech": "v.",
-              "meaning": "to remember"
+              "meaning": "to remember",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2847336399.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "son of"
+              "meaning": "son of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ]
         },
@@ -495,19 +693,37 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God"
+              "meaning": "God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "enyal-",
               "partOfSpeech": "v.",
-              "meaning": "to recall, remember"
+              "meaning": "to recall, remember",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3471453687.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ion",
               "partOfSpeech": "masculine/patronymic name-forming suffix",
-              "meaning": "masculine or patronymic name-forming element"
+              "meaning": "masculine or patronymic name-forming element",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ]
         }
@@ -534,13 +750,25 @@
               "language": "Q.",
               "form": "yén",
               "partOfSpeech": "n.",
-              "meaning": "long Elvish year, 144 solar years; age, era"
+              "meaning": "long Elvish year, 144 solar years; age, era",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3144942559.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ion",
               "partOfSpeech": "patronymic suffix",
-              "meaning": "son of"
+              "meaning": "son of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ]
         },
@@ -552,13 +780,25 @@
               "language": "Q.",
               "form": "lúmë",
               "partOfSpeech": "n.",
-              "meaning": "time, period of time, hour"
+              "meaning": "time, period of time, hour",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3389605587.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "son of, patronymic"
+              "meaning": "son of, patronymic",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ]
         }
@@ -585,13 +825,25 @@
               "language": "Q.",
               "form": "lelya-",
               "partOfSpeech": "v.",
-              "meaning": "to travel, proceed, go"
+              "meaning": "to travel, proceed, go",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3003113301.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-llë",
               "partOfSpeech": "feminine agental suffix",
-              "meaning": "feminine agent"
+              "meaning": "feminine agent",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2726901631.html"
+                }
+              ]
             }
           ]
         },
@@ -603,19 +855,37 @@
               "language": "Q.",
               "form": "tul-",
               "partOfSpeech": "v.",
-              "meaning": "to come, bring, carry, fetch"
+              "meaning": "to come, bring, carry, fetch",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2588932767.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "alassë",
               "partOfSpeech": "n.",
-              "meaning": "happiness, joy, merriment"
+              "meaning": "happiness, joy, merriment",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3383391839.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-llë",
               "partOfSpeech": "suf.",
-              "meaning": "feminine agent"
+              "meaning": "feminine agent",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2726901631.html"
+                }
+              ]
             }
           ],
           "notes": "Tulalassellë is a speculative formation. A feminine agental suffix normally derives an agent from a verbal base. Treat this as a Neo-Quenya compound."
@@ -642,7 +912,13 @@
               "language": "Q.",
               "form": "atan",
               "partOfSpeech": "n.",
-              "meaning": "Man, human being"
+              "meaning": "Man, human being",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2915116991.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -673,7 +949,13 @@
               "language": "Q.",
               "form": "indo",
               "partOfSpeech": "n.",
-              "meaning": "will, resolve, inner thought"
+              "meaning": "will, resolve, inner thought",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1583596137.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -705,13 +987,25 @@
               "language": "Q.",
               "form": "mar",
               "partOfSpeech": "n.",
-              "meaning": "home, dwelling, habitation"
+              "meaning": "home, dwelling, habitation",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1556996255.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "cáno",
               "partOfSpeech": "n.",
-              "meaning": "commander, chieftain, ruler, governor"
+              "meaning": "commander, chieftain, ruler, governor",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-1755704227.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. The short form mar is used as the first element."
@@ -745,13 +1039,25 @@
               "language": "Q.",
               "form": "rainë",
               "partOfSpeech": "n.",
-              "meaning": "peace, good will"
+              "meaning": "peace, good will",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-249436201.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-tar",
               "partOfSpeech": "suf.",
-              "meaning": "lord, king, ruler"
+              "meaning": "lord, king, ruler",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2047935813.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. rainë is Tolkien-attested for peace and good will."
@@ -789,13 +1095,25 @@
               "language": "Q.",
               "form": "arata",
               "partOfSpeech": "adj.",
-              "meaning": "high, noble, exalted, lofty"
+              "meaning": "high, noble, exalted, lofty",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1425282333.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "calima",
               "partOfSpeech": "adj.",
-              "meaning": "bright, luminous"
+              "meaning": "bright, luminous",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2383721897.html"
+                }
+              ]
             },
             {
               "language": "Q.",
@@ -841,19 +1159,37 @@
               "language": "Q.",
               "form": "alcar",
               "partOfSpeech": "n.",
-              "meaning": "glory, splendour, radiance, brilliance"
+              "meaning": "glory, splendour, radiance, brilliance",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2464648865.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "cala",
               "partOfSpeech": "n.",
-              "meaning": "light"
+              "meaning": "light",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1827783683.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ndo",
               "partOfSpeech": "suf.",
-              "meaning": "(masculine) agent"
+              "meaning": "(masculine) agent",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3334912475.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. alcar represents the idea of fame through glory and renown."
@@ -894,13 +1230,25 @@
               "language": "Q.",
               "form": "alya",
               "partOfSpeech": "adj.",
-              "meaning": "rich, prosperous, abundant, blessed"
+              "meaning": "rich, prosperous, abundant, blessed",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-1237975119.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "cauma",
               "partOfSpeech": "n.",
-              "meaning": "protection, shelter, shield"
+              "meaning": "protection, shelter, shield",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-776340551.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. This represents protection associated with prosperity or wealth."
@@ -934,13 +1282,25 @@
               "language": "Q.",
               "form": "Elda",
               "partOfSpeech": "n.",
-              "meaning": "Elf, one of the Star-folk"
+              "meaning": "Elf, one of the Star-folk",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3583944535.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "√GOR",
               "partOfSpeech": "root.",
-              "meaning": "deep, profound; warn, counsel; urge, impel, move"
+              "meaning": "deep, profound; warn, counsel; urge, impel, move",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2864436961.html"
+                }
+              ]
             }
           ],
           "notes": "The initial g- from √GOR disappears (yielding ora- \"to counsel\") or becomes -h- medially after a vowel. Compounding Elda + óro (personal agent noun \"counselor\") gives Eldóro, while Elda + -hor mirrors the tight two-syllable punch of Ælf-rǣd."
@@ -975,13 +1335,25 @@
               "language": "Q.",
               "form": "soron",
               "partOfSpeech": "n.",
-              "meaning": "eagle"
+              "meaning": "eagle",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1250275655.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "#túrë",
               "partOfSpeech": "n.",
-              "meaning": "might, mastery"
+              "meaning": "might, mastery",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3387722417.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. The late Quenya túrë carries the sense of might or mastery; its earlier forms also have the meaning power."
@@ -1015,13 +1387,25 @@
               "language": "ᴹQ.",
               "form": "morco",
               "partOfSpeech": "n.",
-              "meaning": "bear"
+              "meaning": "bear",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://mail.eldamo.org/content/words/word-1805133179.html"
+                }
+              ]
             },
             {
               "language": "ᴹQ.",
               "form": "verya",
               "partOfSpeech": "adj.",
-              "meaning": "bold, brave"
+              "meaning": "bold, brave",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3049789729.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound using Middle Quenya vocabulary."
@@ -1055,13 +1439,25 @@
               "language": "ᴹQ.",
               "form": "verya",
               "partOfSpeech": "adj.",
-              "meaning": "bold, brave"
+              "meaning": "bold, brave",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3049789729.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "sanwë",
               "partOfSpeech": "n.",
-              "meaning": "thought, an act of thinking"
+              "meaning": "thought, an act of thinking",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2491199175.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound and semantic approximation. sanwë represents thought or consideration rather than counsel directly."
@@ -1095,13 +1491,25 @@
               "language": "Q.",
               "form": "alcar",
               "partOfSpeech": "n.",
-              "meaning": "glory, splendour, radiance, brilliance"
+              "meaning": "glory, splendour, radiance, brilliance",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2464648865.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "ohtar",
               "partOfSpeech": "n.",
-              "meaning": "warrior"
+              "meaning": "warrior",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1659068133.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. The construction preserves the association between fame, glory and battle."
@@ -1135,19 +1543,37 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "The One, God"
+              "meaning": "The One, God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "námo",
               "partOfSpeech": "n.",
-              "meaning": "judge"
+              "meaning": "judge",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2265271197.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-nya",
               "partOfSpeech": "suf.",
-              "meaning": "my, possesive suffix"
+              "meaning": "my, possesive suffix",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-1108476903.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. The possessive element -nya is attached to námo; the complete construction is an interpretive name-calque, not an attested Tolkien name."
@@ -1187,19 +1613,37 @@
               "language": "Q.",
               "form": "man",
               "partOfSpeech": "interrogative pronoun",
-              "meaning": "who"
+              "meaning": "who",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2560163767.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "ve",
               "partOfSpeech": "prep.",
-              "meaning": "as, like"
+              "meaning": "as, like",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3992639495.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "The One, God"
+              "meaning": "The One, God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya phrase-name. It preserves the rhetorical question in the Hebrew name; the elements are joined for use as a personal name."
@@ -1234,13 +1678,25 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "The One, God"
+              "meaning": "The One, God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "astaldo",
               "partOfSpeech": "adj.",
-              "meaning": "stalwart, brave"
+              "meaning": "stalwart, brave",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://mail.eldamo.org/content/words/word-945930705.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. The form combines Eru with astaldo, preserving the heroic and strong association of the original name."
@@ -1274,13 +1730,25 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "The One, God"
+              "meaning": "The One, God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "essë",
               "partOfSpeech": "n.",
-              "meaning": "name"
+              "meaning": "name",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2808635967.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. The name-of-God interpretation is chosen here; Samuel also has a long-standing alternative interpretation, 'God has heard'."
@@ -1314,13 +1782,25 @@
               "language": "Q.",
               "form": "melda",
               "partOfSpeech": "adj.",
-              "meaning": "dear, beloved"
+              "meaning": "dear, beloved",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3417752301.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ro",
               "partOfSpeech": "suf.",
-              "meaning": "masculine name element"
+              "meaning": "masculine name element",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3861655215.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya personal-name formation combining melda 'beloved' with the proposed masculine name-forming element -ro."
@@ -1355,13 +1835,25 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "The One, God"
+              "meaning": "The One, God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "anna",
               "partOfSpeech": "n.",
-              "meaning": "gift; a thing handed or brought to someone"
+              "meaning": "gift; a thing handed or brought to someone",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3547079839.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound using Tolkien-attested vocabulary. Eruanna is also used as an equivalent for Jan; the same Quenya construction can represent more than one source name."
@@ -1395,13 +1887,25 @@
               "language": "Q.",
               "form": "lië",
               "partOfSpeech": "n.",
-              "meaning": "people, folk"
+              "meaning": "people, folk",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-399279737.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "#túrë",
               "partOfSpeech": "n.",
-              "meaning": "mastery, victory; late Quenya glossed *might, mastery"
+              "meaning": "mastery, victory; late Quenya glossed *might, mastery",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3387722417.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. The elements are Tolkien-attested, though this exact compound is not."
@@ -1435,13 +1939,25 @@
               "language": "Q.",
               "form": "rocco",
               "partOfSpeech": "n.",
-              "meaning": "horse"
+              "meaning": "horse",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2952848001.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-(n)dil",
               "partOfSpeech": "suf.",
-              "meaning": "friend, -lover; devotion, disinterested love"
+              "meaning": "friend, -lover; devotion, disinterested love",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3404386397.html"
+                }
+              ]
             }
           ],
           "notes": ""
@@ -1480,7 +1996,13 @@
               "language": "ᴹQ.",
               "form": "turo",
               "partOfSpeech": "n. / name-element",
-              "meaning": "master, victor, lord"
+              "meaning": "master, victor, lord",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1271448741.html"
+                }
+              ]
             }
           ],
           "notes": "Uses a Middle Quenya form from the Etymologies meaning master, victor or lord. This is an older conceptual layer (ᴹQ.), not a late Quenya personal name.",
@@ -1521,7 +2043,13 @@
               "language": "ᴺQ.",
               "form": "!alassëa",
               "partOfSpeech": "adj.",
-              "meaning": "joyful, happy, merry"
+              "meaning": "joyful, happy, merry",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-79485299.html"
+                }
+              ]
             },
             {
               "language": "Q.",
@@ -1569,13 +2097,25 @@
               "language": "Q.",
               "form": "ohtar",
               "partOfSpeech": "n.",
-              "meaning": "warrior"
+              "meaning": "warrior",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1659068133.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "son of, masculine patronymic"
+              "meaning": "son of, masculine patronymic",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ],
           "notes": "Associative Neo-Quenya equivalent, not a direct etymological calque. The origin of Marcus is uncertain, though it is probably connected with Mars; Ohtarion preserves the martial association without claiming that the name literally means 'warrior's son'."
@@ -1607,13 +2147,25 @@
               "language": "Q.",
               "form": "nos(së)",
               "partOfSpeech": "n.",
-              "meaning": "kindred, family"
+              "meaning": "kindred, family",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1052679397.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "yondo",
               "partOfSpeech": "n.",
-              "meaning": "son, male descendant"
+              "meaning": "son, male descendant",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2449672867.html"
+                }
+              ]
             }
           ],
           "notes": "Neo-Quenya compound. It interprets the ancestral element through nos(së) 'kindred, family' and yondo 'son, descendant'; it is not a literal word-for-word translation of the Old Norse elements."
@@ -1648,19 +2200,37 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "The One, God"
+              "meaning": "The One, God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "alcar",
               "partOfSpeech": "n.",
-              "meaning": "glory, splendour, radiance, brilliance"
+              "meaning": "glory, splendour, radiance, brilliance",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2464648865.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ],
           "sources": []
@@ -1698,7 +2268,13 @@
               "language": "Q.",
               "form": "#meldë",
               "partOfSpeech": "n.",
-              "meaning": "*friend (feminine)"
+              "meaning": "*friend (feminine)",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3184160293.html"
+                }
+              ]
             }
           ]
         },
@@ -1710,13 +2286,25 @@
               "language": "ᴹQ.",
               "form": "miue (miuy-)",
               "partOfSpeech": "n.",
-              "meaning": "cat"
+              "meaning": "cat",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-526886071.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-(n)dil",
               "partOfSpeech": "suf.",
-              "meaning": "friend, -lover; devotion, disinterested love"
+              "meaning": "friend, -lover; devotion, disinterested love",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3404386397.html"
+                }
+              ]
             }
           ]
         }
@@ -1759,13 +2347,25 @@
               "language": "Q.",
               "form": "yanwë",
               "partOfSpeech": "n.",
-              "meaning": "joining"
+              "meaning": "joining",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-331851661.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-on¹",
               "partOfSpeech": "suf.",
-              "meaning": "masculine suffix"
+              "meaning": "masculine suffix",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2362968439.html"
+                }
+              ]
             }
           ]
         }
@@ -1799,13 +2399,25 @@
               "language": "Q.",
               "form": "#mehtar",
               "partOfSpeech": "n.",
-              "meaning": "warrior"
+              "meaning": "warrior",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2012734115.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-wë",
               "partOfSpeech": "suf.",
-              "meaning": "ancient name suffix (usually masculine)"
+              "meaning": "ancient name suffix (usually masculine)",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-855727975.html"
+                }
+              ]
             }
           ],
           "sources": []
@@ -1839,13 +2451,25 @@
               "language": "Q.",
               "form": "tára",
               "partOfSpeech": "adj.",
-              "meaning": "high, lofty"
+              "meaning": "high, lofty",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2753253893.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "poetic masculine name ending; aesthetic, not a literal translation"
+              "meaning": "poetic masculine name ending; aesthetic, not a literal translation",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ],
           "notes": "The name’s etymology is uncertain, so this is a poetic interpretation of the traditional ‘exalted’ gloss. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -1875,13 +2499,25 @@
               "language": "Q.",
               "form": "cemen",
               "partOfSpeech": "n.",
-              "meaning": "earth"
+              "meaning": "earth",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2394428783.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "poetic masculine name ending"
+              "meaning": "poetic masculine name ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic rendering of the human/earth association, not a claim that the Hebrew name literally means ‘child of the earth’. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -1911,7 +2547,13 @@
               "language": "Q.",
               "form": "nár",
               "partOfSpeech": "n.",
-              "meaning": "flame, fire"
+              "meaning": "flame, fire",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-4044538879.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -1947,13 +2589,25 @@
               "language": "Q.",
               "form": "astaldo",
               "partOfSpeech": "adj./n.",
-              "meaning": "brave, valiant"
+              "meaning": "brave, valiant",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://mail.eldamo.org/content/words/word-945930705.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "atan",
               "partOfSpeech": "n.",
-              "meaning": "man, human being"
+              "meaning": "man, human being",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2915116991.html"
+                }
+              ]
             }
           ],
           "notes": "A semantic calque of the traditional meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -1983,13 +2637,25 @@
               "language": "Q.",
               "form": "morco",
               "partOfSpeech": "n.",
-              "meaning": "bear"
+              "meaning": "bear",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://mail.eldamo.org/content/words/word-1805133179.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "aran",
               "partOfSpeech": "n.",
-              "meaning": "king"
+              "meaning": "king",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1669828031.html"
+                }
+              ]
             }
           ],
           "notes": "A deliberately speculative poetic interpretation of one proposed etymology, not a settled derivation. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2019,13 +2685,25 @@
               "language": "Q.",
               "form": "alassë",
               "partOfSpeech": "n.",
-              "meaning": "happiness, joy"
+              "meaning": "happiness, joy",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3383391839.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-on",
               "partOfSpeech": "suf.",
-              "meaning": "poetic masculine name ending"
+              "meaning": "poetic masculine name ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2362968439.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic name built from the Hebrew meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2055,13 +2733,25 @@
               "language": "Q.",
               "form": "atar",
               "partOfSpeech": "n.",
-              "meaning": "father"
+              "meaning": "father",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-4270658761.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "sérë",
               "partOfSpeech": "n.",
-              "meaning": "peace, rest"
+              "meaning": "peace, rest",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-4230435027.html"
+                }
+              ]
             }
           ],
           "notes": "A direct semantic calque of the Hebrew source name. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2091,13 +2781,25 @@
               "language": "Q.",
               "form": "enda",
               "partOfSpeech": "n.",
-              "meaning": "inner thought, heart (mental)"
+              "meaning": "inner thought, heart (mental)",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1548997869.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-órë",
               "partOfSpeech": "suf.",
-              "meaning": "poetic name element referring to the inner mind"
+              "meaning": "poetic name element referring to the inner mind",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2864436961.html"
+                }
+              ]
             }
           ],
           "notes": "Uses the alternative ‘whole-hearted’ interpretation; the etymology is disputed. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2133,7 +2835,13 @@
               "language": "Q.",
               "form": "atan",
               "partOfSpeech": "n.",
-              "meaning": "man, human being"
+              "meaning": "man, human being",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2915116991.html"
+                }
+              ]
             }
           ],
           "notes": "A Neo-Quenya phrase-like compound; the freedom element is interpretive. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2163,13 +2871,25 @@
               "language": "Q.",
               "form": "turca",
               "partOfSpeech": "adj.",
-              "meaning": "strong, powerful"
+              "meaning": "strong, powerful",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1433434657.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "atan",
               "partOfSpeech": "n.",
-              "meaning": "man, human being"
+              "meaning": "man, human being",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2915116991.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic rendering of the ‘subduer’ idea rather than a strict verb-based calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2199,7 +2919,13 @@
               "language": "Q.",
               "form": "almë",
               "partOfSpeech": "n.",
-              "meaning": "good fortune, blessedness"
+              "meaning": "good fortune, blessedness",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1442578625.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -2235,13 +2961,25 @@
               "language": "Q.",
               "form": "tulca",
               "partOfSpeech": "adj.",
-              "meaning": "firm, steadfast"
+              "meaning": "firm, steadfast",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2434123209.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "atan",
               "partOfSpeech": "n.",
-              "meaning": "man, human being"
+              "meaning": "man, human being",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2915116991.html"
+                }
+              ]
             }
           ],
           "notes": "A close semantic calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2271,13 +3009,25 @@
               "language": "ᴺQ.",
               "form": "#rehta-",
               "partOfSpeech": "v.",
-              "meaning": "to rescue, save; Neo-Quenya reconstruction"
+              "meaning": "to rescue, save; Neo-Quenya reconstruction",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3286818751.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ndo",
               "partOfSpeech": "suf.",
-              "meaning": "agent-forming suffix"
+              "meaning": "agent-forming suffix",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3334912475.html"
+                }
+              ]
             }
           ],
           "notes": "The verb is a Neo-Quenya reconstruction; the agent formation is a poetic calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2307,7 +3057,13 @@
               "language": "Q.",
               "form": "vanya",
               "partOfSpeech": "adj.",
-              "meaning": "fair, beautiful"
+              "meaning": "fair, beautiful",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-1127545279.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -2343,7 +3099,13 @@
               "language": "Q.",
               "form": "cemen",
               "partOfSpeech": "n.",
-              "meaning": "earth"
+              "meaning": "earth",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2394428783.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -2379,13 +3141,25 @@
               "language": "Q.",
               "form": "sanwë",
               "partOfSpeech": "n.",
-              "meaning": "thought"
+              "meaning": "thought",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2491199175.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "poetic masculine name ending"
+              "meaning": "poetic masculine name ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic interpretation of the Germanic name element. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2415,13 +3189,25 @@
               "language": "Q.",
               "form": "lala-",
               "partOfSpeech": "v.",
-              "meaning": "to laugh"
+              "meaning": "to laugh",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2739279489.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ndo",
               "partOfSpeech": "suf.",
-              "meaning": "agent-forming suffix"
+              "meaning": "agent-forming suffix",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3334912475.html"
+                }
+              ]
             }
           ],
           "notes": "Built from Tolkien’s Quenya verb lala- ‘to laugh’; the agent form is a Neo-Quenya name formation. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2451,7 +3237,13 @@
               "language": "Q.",
               "form": "telco",
               "partOfSpeech": "n.",
-              "meaning": "leg, stem"
+              "meaning": "leg, stem",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2084279421.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -2487,7 +3279,13 @@
               "language": "Q.",
               "form": "telco",
               "partOfSpeech": "n.",
-              "meaning": "leg, stem"
+              "meaning": "leg, stem",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2084279421.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -2523,13 +3321,25 @@
               "language": "Q.",
               "form": "envinyata-",
               "partOfSpeech": "v.",
-              "meaning": "to renew, heal"
+              "meaning": "to renew, heal",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2734281471.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ndo",
               "partOfSpeech": "suf.",
-              "meaning": "agent-forming suffix"
+              "meaning": "agent-forming suffix",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3334912475.html"
+                }
+              ]
             }
           ],
           "notes": "The form is a Neo-Quenya agent name based on a renewal/healing verb. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2559,13 +3369,25 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God"
+              "meaning": "God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "anna",
               "partOfSpeech": "n.",
-              "meaning": "gift"
+              "meaning": "gift",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3547079839.html"
+                }
+              ]
             }
           ],
           "notes": "A concise semantic calque of the Hebrew meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2595,7 +3417,13 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God"
+              "meaning": "God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -2703,13 +3531,25 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God"
+              "meaning": "God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "anna",
               "partOfSpeech": "n.",
-              "meaning": "gift"
+              "meaning": "gift",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3547079839.html"
+                }
+              ]
             }
           ],
           "notes": "A semantic calque of the Hebrew source meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2739,7 +3579,13 @@
               "language": "Q.",
               "form": "arata",
               "partOfSpeech": "adj.",
-              "meaning": "noble, exalted"
+              "meaning": "noble, exalted",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1425282333.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -2775,13 +3621,25 @@
               "language": "Q.",
               "form": "anna",
               "partOfSpeech": "n.",
-              "meaning": "gift"
+              "meaning": "gift",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3547079839.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "poetic masculine name ending"
+              "meaning": "poetic masculine name ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic nominal rendering of the ‘he gave’ meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2811,13 +3669,25 @@
               "language": "Q.",
               "form": "sérë",
               "partOfSpeech": "n.",
-              "meaning": "peace, rest"
+              "meaning": "peace, rest",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-4230435027.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "ondo",
               "partOfSpeech": "n.",
-              "meaning": "stone; used here only as an aesthetic ending"
+              "meaning": "stone; used here only as an aesthetic ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3686939787.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic name based on the ‘rest’ interpretation; the ending is aesthetic, not semantic. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2847,7 +3717,13 @@
               "language": "Q.",
               "form": "alda",
               "partOfSpeech": "n.",
-              "meaning": "tree"
+              "meaning": "tree",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-539805327.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -2883,13 +3759,25 @@
               "language": "Q.",
               "form": "rocco",
               "partOfSpeech": "n.",
-              "meaning": "horse"
+              "meaning": "horse",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2952848001.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-(n)dil",
               "partOfSpeech": "suf.",
-              "meaning": "friend, devoted one"
+              "meaning": "friend, devoted one",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3404386397.html"
+                }
+              ]
             }
           ],
           "notes": "This uses the meaningful friend-suffix -(n)dil, but substitutes a horse image for the uncertain deer element; a poetic adaptation, not a literal calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2919,7 +3807,13 @@
               "language": "Q.",
               "form": "ondo",
               "partOfSpeech": "n.",
-              "meaning": "stone, rock"
+              "meaning": "stone, rock",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3686939787.html"
+                }
+              ]
             }
           ],
           "notes": "A direct semantic calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2949,19 +3843,37 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God"
+              "meaning": "God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "envinyata-",
               "partOfSpeech": "v.",
-              "meaning": "to renew, heal"
+              "meaning": "to renew, heal",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2734281471.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ndo",
               "partOfSpeech": "suf.",
-              "meaning": "agent-forming suffix"
+              "meaning": "agent-forming suffix",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3334912475.html"
+                }
+              ]
             }
           ],
           "notes": "A Neo-Quenya compound expressing divine healing. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -2991,13 +3903,25 @@
               "language": "Q.",
               "form": "astaldo",
               "partOfSpeech": "adj./n.",
-              "meaning": "brave, valiant"
+              "meaning": "brave, valiant",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://mail.eldamo.org/content/words/word-945930705.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "aran",
               "partOfSpeech": "n.",
-              "meaning": "king"
+              "meaning": "king",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1669828031.html"
+                }
+              ]
             }
           ],
           "notes": "A semantic calque of the traditional Germanic interpretation. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3063,13 +3987,25 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God"
+              "meaning": "God",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "mára",
               "partOfSpeech": "adj.",
-              "meaning": "good"
+              "meaning": "good",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2202508353.html"
+                }
+              ]
             }
           ],
           "notes": "A straightforward semantic calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3099,13 +4035,25 @@
               "language": "Q.",
               "form": "turca",
               "partOfSpeech": "adj.",
-              "meaning": "strong, powerful"
+              "meaning": "strong, powerful",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1433434657.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "atar",
               "partOfSpeech": "n.",
-              "meaning": "father; used here only as an aesthetic ending"
+              "meaning": "father; used here only as an aesthetic ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-4270658761.html"
+                }
+              ]
             }
           ],
           "notes": "Poetic rendering of victory/strength; the ending is aesthetic and not semantic. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3135,13 +4083,25 @@
               "language": "Q.",
               "form": "turca",
               "partOfSpeech": "adj.",
-              "meaning": "strong, powerful"
+              "meaning": "strong, powerful",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1433434657.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "hesto",
               "partOfSpeech": "n.",
-              "meaning": "captain"
+              "meaning": "captain",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-2935180191.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic semantic adaptation of the Germanic elements. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3171,7 +4131,13 @@
               "language": "Q.",
               "form": "aistana",
               "partOfSpeech": "adj.",
-              "meaning": "blessed"
+              "meaning": "blessed",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3341755013.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -3207,13 +4173,25 @@
               "language": "Q.",
               "form": "morë",
               "partOfSpeech": "adj.",
-              "meaning": "dark"
+              "meaning": "dark",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-328296059.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "poetic masculine name ending"
+              "meaning": "poetic masculine name ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic colour association; not a literal compound for ‘brown’. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3249,7 +4227,13 @@
               "language": "ᴺQ.",
               "form": "-on",
               "partOfSpeech": "suf.",
-              "meaning": "aesthetic masculine name ending"
+              "meaning": "aesthetic masculine name ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2362968439.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic name based on the Hebrew meaning; the ending is aesthetic. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3279,13 +4263,25 @@
               "language": "Q.",
               "form": "arcas",
               "partOfSpeech": "n.",
-              "meaning": "crown"
+              "meaning": "crown",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1431695553.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-tar",
               "partOfSpeech": "suf.",
-              "meaning": "poetic agent/name ending"
+              "meaning": "poetic agent/name ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2047935813.html"
+                }
+              ]
             }
           ],
           "notes": "Based on Quenya arcas ‘crown’; the final formation is Neo-Quenya. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3315,13 +4311,25 @@
               "language": "Q.",
               "form": "arata",
               "partOfSpeech": "adj.",
-              "meaning": "noble, exalted"
+              "meaning": "noble, exalted",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1425282333.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "atan",
               "partOfSpeech": "n.",
-              "meaning": "man, human being"
+              "meaning": "man, human being",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2915116991.html"
+                }
+              ]
             }
           ],
           "notes": "A semantic calque of the Latin-derived meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3351,13 +4359,25 @@
               "language": "Q.",
               "form": "taurë",
               "partOfSpeech": "n.",
-              "meaning": "forest, great wood"
+              "meaning": "forest, great wood",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3090473943.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ion",
               "partOfSpeech": "suf.",
-              "meaning": "poetic masculine name ending"
+              "meaning": "poetic masculine name ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+                }
+              ]
             }
           ],
           "notes": "The name’s origin is uncertain; this uses the proposed forest association. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3423,7 +4443,13 @@
               "language": "Q.",
               "form": "súlë",
               "partOfSpeech": "n.",
-              "meaning": "breath, spirit-breath"
+              "meaning": "breath, spirit-breath",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3139850309.html"
+                }
+              ]
             }
           ],
           "notes": "A direct semantic rendering using Quenya súlë. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3453,13 +4479,25 @@
               "language": "ᴺQ.",
               "form": "col-",
               "partOfSpeech": "v.",
-              "meaning": "to bear, carry"
+              "meaning": "to bear, carry",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-4251142745.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ndo",
               "partOfSpeech": "suf.",
-              "meaning": "agent-forming suffix"
+              "meaning": "agent-forming suffix",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3334912475.html"
+                }
+              ]
             }
           ],
           "notes": "A Neo-Quenya agent formation based on the carrying/bearing sense. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3489,13 +4527,25 @@
               "language": "Q.",
               "form": "cir-",
               "partOfSpeech": "v.",
-              "meaning": "to cut"
+              "meaning": "to cut",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3175428769.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ndo",
               "partOfSpeech": "suf.",
-              "meaning": "agent-forming suffix"
+              "meaning": "agent-forming suffix",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3334912475.html"
+                }
+              ]
             }
           ],
           "notes": "A Neo-Quenya agent name based on the Quenya verb ‘to cut’. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3531,7 +4581,13 @@
               "language": "Q.",
               "form": "aran",
               "partOfSpeech": "n.",
-              "meaning": "king"
+              "meaning": "king",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1669828031.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic compound; the army element is Neo-Quenya. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3561,7 +4617,13 @@
               "language": "Q.",
               "form": "tulca",
               "partOfSpeech": "adj.",
-              "meaning": "firm, steadfast"
+              "meaning": "firm, steadfast",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2434123209.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
@@ -3597,13 +4659,25 @@
               "language": "Q.",
               "form": "aina",
               "partOfSpeech": "adj.",
-              "meaning": "holy"
+              "meaning": "holy",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-234675263.html"
+                }
+              ]
             },
             {
               "language": "ᴺQ.",
               "form": "-ssë",
               "partOfSpeech": "suf.",
-              "meaning": "abstract/place-like poetic ending"
+              "meaning": "abstract/place-like poetic ending",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-3708830239.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic abstraction of the Greek elements; not a literal personal-name calque. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3633,13 +4707,25 @@
               "language": "Q.",
               "form": "lissë",
               "partOfSpeech": "adj./n.",
-              "meaning": "sweet, gracious"
+              "meaning": "sweet, gracious",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2496618851.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic feminine name built from the Quenya word for sweetness/graciousness. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3669,13 +4755,25 @@
               "language": "Q.",
               "form": "arin",
               "partOfSpeech": "n.",
-              "meaning": "morning; dawn"
+              "meaning": "morning; dawn",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-95332543.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic feminine calque of the Latin meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3705,13 +4803,25 @@
               "language": "ᴺQ.",
               "form": "cala",
               "partOfSpeech": "n.",
-              "meaning": "light; Neo-Quenya form"
+              "meaning": "light; Neo-Quenya form",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1827783683.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic interpretation of brightness; the light element is Neo-Quenya. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3741,13 +4851,25 @@
               "language": "Q.",
               "form": "aina",
               "partOfSpeech": "adj.",
-              "meaning": "holy"
+              "meaning": "holy",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://www.eldamo.org/content/words/word-234675263.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic feminine rendering of the divine association. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3777,13 +4899,25 @@
               "language": "Q.",
               "form": "ilúvë",
               "partOfSpeech": "n.",
-              "meaning": "the whole, allness"
+              "meaning": "the whole, allness",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-109857553.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic interpretation of the Germanic ‘whole’ element. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3813,13 +4947,25 @@
               "language": "Q.",
               "form": "elen",
               "partOfSpeech": "n.",
-              "meaning": "star"
+              "meaning": "star",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1319998893.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ],
           "notes": "Uses the traditional ‘star’ interpretation, while acknowledging the uncertain etymology. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3849,13 +4995,25 @@
               "language": "Q.",
               "form": "lissë",
               "partOfSpeech": "adj./n.",
-              "meaning": "sweet, gracious"
+              "meaning": "sweet, gracious",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2496618851.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic feminine calque of the virtue-name meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3885,13 +5043,25 @@
               "language": "Q.",
               "form": "lissë",
               "partOfSpeech": "adj./n.",
-              "meaning": "sweet, gracious"
+              "meaning": "sweet, gracious",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2496618851.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "-iel",
               "partOfSpeech": "suf.",
-              "meaning": "daughter of"
+              "meaning": "daughter of",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-1576586721.html"
+                }
+              ]
             }
           ],
           "notes": "A poetic feminine calque of the Hebrew meaning. The proposed Quenya form is a Neo-Quenya/poetic construction, not a Tolkien-attested personal name."
@@ -3924,13 +5094,25 @@
               "language": "Q.",
               "form": "Eru",
               "partOfSpeech": "n.",
-              "meaning": "God, The One"
+              "meaning": "God, The One",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-3323631173.html"
+                }
+              ]
             },
             {
               "language": "Q.",
               "form": "raina",
               "partOfSpeech": "adj.",
-              "meaning": "smiling, gracious"
+              "meaning": "smiling, gracious",
+              "sources": [
+                {
+                  "title": "Eldamo",
+                  "url": "https://eldamo.org/content/words/word-2109368085.html"
+                }
+              ]
             },
             {
               "language": "Q.",

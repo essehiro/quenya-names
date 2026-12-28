@@ -3327,7 +3327,8 @@
               "meaning": "masculine name ending"
             }
           ],
-          "sources": []
+          "sources": [],
+          "notes": "Also used for Jack, another name in the Johannes family."
         }
       ],
       "sources": [],
@@ -3341,7 +3342,8 @@
       "eq.0.components.1.meaning": "smiling, gracious",
       "eq.0.components.2.partOfSpeech": "suf.",
       "eq.0.components.2.meaning": "masculine name ending",
-      "eq.0.components.2.form": "-o"
+      "eq.0.components.2.form": "-o",
+      "eq.0.notes": "Also used for Jack, another name in the Johannes family."
     }
   ]
 }

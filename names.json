@@ -5194,3 +5194,1141 @@
     }
   ]
 }
+[
+  {
+    "name": "Amara",
+    "origin": "Igbo",
+    "originalMeaning": "Grace.",
+    "equivalents": [
+      {
+        "name": "Máriellë",
+        "interpretation": "She Who Embodies Grace",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "márië",
+            "partOfSpeech": "n.",
+            "meaning": "goodness, good estate, happiness",
+            "sources": [
+              {
+                "title": "Eldamo – márië",
+                "url": "https://www.eldamo.org/content/words/word-3281865629.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-llë",
+            "partOfSpeech": "suf.",
+            "meaning": "feminine agent",
+            "sources": [
+              {
+                "title": "Eldamo – -llë",
+                "url": "https://www.eldamo.org/content/words/word-2726901631.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A poetic approximation: márië expresses goodness and happiness rather than having the exact lexical meaning 'grace'. The feminine-agent formation follows the archive's Márallë model."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Amara",
+        "url": "https://www.behindthename.com/name/amara-1"
+      }
+    ]
+  },
+  {
+    "name": "Leila",
+    "origin": "Persian, Arabic",
+    "originalMeaning": "Variant of Layla, meaning night.",
+    "equivalents": [
+      {
+        "name": "Lómiel",
+        "interpretation": "Daughter of Night",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "lómë",
+            "partOfSpeech": "n.",
+            "meaning": "night, twilight, dusk",
+            "sources": [
+              {
+                "title": "Eldamo – lómë",
+                "url": "https://eldamo.org/content/words/word-2401626913.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Neo-Quenya personal-name formation following the archive's Vanyiel model."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Leila",
+        "url": "https://www.behindthename.com/name/leila"
+      },
+      {
+        "title": "Behind the Name – Layla",
+        "url": "https://www.behindthename.com/name/layla"
+      }
+    ]
+  },
+  {
+    "name": "Nadia",
+    "origin": "Slavic; Western European usage",
+    "originalMeaning": "A Western European form of Nadya, meaning hope.",
+    "equivalents": [
+      {
+        "name": "Esteliel",
+        "interpretation": "Daughter of Hope",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "estel",
+            "partOfSpeech": "n.",
+            "meaning": "hope, trust, faith",
+            "sources": [
+              {
+                "title": "Eldamo – estel",
+                "url": "https://eldamo.org/content/words/word-3298435681.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Neo-Quenya personal-name formation."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Nadia",
+        "url": "https://www.behindthename.com/name/nadia-1"
+      },
+      {
+        "title": "Behind the Name – Nadya",
+        "url": "https://www.behindthename.com/name/nadya"
+      }
+    ]
+  },
+  {
+    "name": "Soraya",
+    "origin": "Persian",
+    "originalMeaning": "Persian form of Thurayya, the Arabic name for the Pleiades star cluster.",
+    "equivalents": [
+      {
+        "name": "Eleniel",
+        "interpretation": "Daughter of the Stars",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "elen",
+            "partOfSpeech": "n.",
+            "meaning": "star",
+            "sources": [
+              {
+                "title": "Eldamo – elen",
+                "url": "https://www.eldamo.org/content/words/word-1319998893.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A poetic rendering of the Pleiades as a group of stars, rather than a literal translation of the cluster's name."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Soraya",
+        "url": "https://www.behindthename.com/name/soraya"
+      },
+      {
+        "title": "Behind the Name – Thurayya",
+        "url": "https://www.behindthename.com/name/thurayya"
+      }
+    ]
+  },
+  {
+    "name": "Idris",
+    "origin": "Arabic, Hausa, Malay, Indonesian",
+    "originalMeaning": "Possibly 'interpreter' or 'teacher', associated with the Arabic root darasa, meaning to study or learn.",
+    "equivalents": [
+      {
+        "name": "Quetando",
+        "interpretation": "The Speaker; The Interpreter",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "quet-",
+            "partOfSpeech": "v.",
+            "meaning": "to say, speak, tell",
+            "sources": [
+              {
+                "title": "Eldamo – Quenya phrase and quet-",
+                "url": "https://www.eldamo.org/content/words/word-4094173783.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-ndo",
+            "partOfSpeech": "suf.",
+            "meaning": "masculine agent",
+            "sources": [
+              {
+                "title": "Eldamo – -ndo",
+                "url": "https://www.eldamo.org/content/words/word-3334912475.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A Neo-Quenya agent formation. 'Interpreter' is an interpretive extension of the attested meaning 'speaker', not a direct dictionary gloss."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Idris",
+        "url": "https://www.behindthename.com/name/idris-1"
+      }
+    ]
+  },
+  {
+    "name": "Tariq",
+    "origin": "Arabic, Urdu",
+    "originalMeaning": "Visitor or one who knocks at the door; also the Arabic name of the morning star.",
+    "equivalents": [
+      {
+        "name": "Aurëelen",
+        "interpretation": "Morning Star",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "aurë",
+            "partOfSpeech": "n.",
+            "meaning": "daylight, morning",
+            "sources": [
+              {
+                "title": "Eldamo – aurë",
+                "url": "https://eldamo.org/content/words/word-3521740537.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "elen",
+            "partOfSpeech": "n.",
+            "meaning": "star",
+            "sources": [
+              {
+                "title": "Eldamo – elen",
+                "url": "https://www.eldamo.org/content/words/word-1319998893.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A Neo-Quenya compound calquing the name's celestial association, rather than its literal meaning 'visitor'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Tariq",
+        "url": "https://www.behindthename.com/name/tariq"
+      }
+    ]
+  },
+  {
+    "name": "Zayn",
+    "origin": "Arabic",
+    "originalMeaning": "Beauty, grace.",
+    "equivalents": [
+      {
+        "name": "Vanimiel",
+        "interpretation": "Daughter of Beauty",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "vanima",
+            "partOfSpeech": "adj.",
+            "meaning": "beautiful, fair",
+            "sources": [
+              {
+                "title": "Eldamo – vanima",
+                "url": "https://www.eldamo.org/content/words/word-3915000503.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Neo-Quenya personal-name formation following the archive's Vanyiel model."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Zayn",
+        "url": "https://www.behindthename.com/name/zayn"
+      }
+    ]
+  },
+  {
+    "name": "Yasmin",
+    "origin": "Persian, Arabic, Hebrew",
+    "originalMeaning": "Jasmine; derived from Persian yāsamīn.",
+    "equivalents": [
+      {
+        "name": "Lótiel",
+        "interpretation": "Daughter of Flowers; Flower-maiden",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "lótë",
+            "partOfSpeech": "n.",
+            "meaning": "flower, single blossom",
+            "sources": [
+              {
+                "title": "Eldamo – lótë",
+                "url": "https://www.eldamo.org/content/words/word-2634469607.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A poetic botanical calque. It represents the flower meaning rather than the specific jasmine species."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Yasmin",
+        "url": "https://www.behindthename.com/name/yasmin"
+      }
+    ]
+  },
+  {
+    "name": "Farah",
+    "origin": "Arabic, Persian, Urdu, Malay",
+    "originalMeaning": "Joy, happiness.",
+    "equivalents": [
+      {
+        "name": "Alassellë",
+        "interpretation": "She Who Embodies Joy",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "alassë",
+            "partOfSpeech": "n.",
+            "meaning": "happiness, joy, merriment",
+            "sources": [
+              {
+                "title": "Eldamo – alassë",
+                "url": "https://eldamo.org/content/words/word-3383391839.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-llë",
+            "partOfSpeech": "suf.",
+            "meaning": "feminine agent",
+            "sources": [
+              {
+                "title": "Eldamo – -llë",
+                "url": "https://www.eldamo.org/content/words/word-2726901631.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Neo-Quenya feminine-agent formation following the archive's Márallë model."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Farah",
+        "url": "https://www.behindthename.com/name/farah"
+      }
+    ]
+  },
+  {
+    "name": "Anika",
+    "origin": "German, Dutch, Danish, Polish, Slovene",
+    "originalMeaning": "Diminutive of Anna or Ana; Anna is a form of Hannah, whose Hebrew meaning is favour or grace.",
+    "equivalents": [
+      {
+        "name": "Máriel",
+        "interpretation": "Daughter of Grace; Daughter of Goodness",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "márië",
+            "partOfSpeech": "n.",
+            "meaning": "goodness, happiness, good estate",
+            "sources": [
+              {
+                "title": "Eldamo – márië",
+                "url": "https://www.eldamo.org/content/words/word-3281865629.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A poetic approximation of grace through the Quenya concept of goodness and well-being."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Anika",
+        "url": "https://www.behindthename.com/name/anika-1"
+      },
+      {
+        "title": "Behind the Name – Hannah",
+        "url": "https://www.behindthename.com/name/hannah"
+      }
+    ]
+  },
+  {
+    "name": "Priya",
+    "origin": "Sanskrit; Hindu, Hindi and other Indian usage",
+    "originalMeaning": "Beloved.",
+    "equivalents": [
+      {
+        "name": "Meldallë",
+        "interpretation": "She Who Is Beloved",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "melda",
+            "partOfSpeech": "adj.",
+            "meaning": "dear, beloved",
+            "sources": [
+              {
+                "title": "Eldamo – melda",
+                "url": "https://eldamo.org/content/words/word-3417752301.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-llë",
+            "partOfSpeech": "suf.",
+            "meaning": "feminine agent",
+            "sources": [
+              {
+                "title": "Eldamo – -llë",
+                "url": "https://www.eldamo.org/content/words/word-2726901631.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Neo-Quenya feminine-agent formation following the archive's Márallë model."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Priya",
+        "url": "https://www.behindthename.com/name/priya"
+      }
+    ]
+  },
+  {
+    "name": "Kavya",
+    "origin": "Indian; Tamil usage",
+    "originalMeaning": "A form of Kavita, from Sanskrit kavitā, meaning poem.",
+    "equivalents": [
+      {
+        "name": "Lindiel",
+        "interpretation": "Daughter of Song; Poetess",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "lindë",
+            "partOfSpeech": "n.",
+            "meaning": "singing, song, musical sound",
+            "sources": [
+              {
+                "title": "Eldamo – lindë",
+                "url": "https://www.eldamo.org/content/words/word-403686503.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A poetic interpretation connecting poetry with song. It does not claim that lindë literally means poem."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Kavya",
+        "url": "https://www.behindthename.com/name/kavya/submitted"
+      },
+      {
+        "title": "Behind the Name – Kavita",
+        "url": "https://www.behindthename.com/name/kavita"
+      }
+    ]
+  },
+  {
+    "name": "Arjun",
+    "origin": "Sanskrit; Hindi and other Indian usage",
+    "originalMeaning": "Modern form of Arjuna, meaning white or clear.",
+    "equivalents": [
+      {
+        "name": "Calimando",
+        "interpretation": "He Who Shines; The Bright One",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "calima",
+            "partOfSpeech": "adj.",
+            "meaning": "bright, luminous",
+            "sources": [
+              {
+                "title": "Eldamo – calima",
+                "url": "https://www.eldamo.org/content/words/word-2383721897.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-ndo",
+            "partOfSpeech": "suf.",
+            "meaning": "masculine agent",
+            "sources": [
+              {
+                "title": "Eldamo – -ndo",
+                "url": "https://www.eldamo.org/content/words/word-3334912475.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Neo-Quenya agent formation following the archive's Failando model. The interpretation emphasizes brightness rather than literal whiteness."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Arjuna",
+        "url": "https://www.behindthename.com/name/arjuna"
+      }
+    ]
+  },
+  {
+    "name": "Dev",
+    "origin": "Hindi, Marathi; Sanskrit",
+    "originalMeaning": "Derived from Sanskrit deva, meaning god or deity.",
+    "equivalents": [
+      {
+        "name": "Ainuion",
+        "interpretation": "Son of a Holy One; Divine Son",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "Ainu",
+            "partOfSpeech": "n.",
+            "meaning": "holy one, angelic spirit",
+            "sources": [
+              {
+                "title": "Eldamo – Ainu",
+                "url": "https://www.eldamo.org/content/words/word-2369702793.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-ion",
+            "partOfSpeech": "suf.",
+            "meaning": "son of, patronymic",
+            "sources": [
+              {
+                "title": "Eldamo – -ion",
+                "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A Neo-Quenya construction. Ainu is used in its later sense of holy spirit, rather than the early sense of a pagan god."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Dev",
+        "url": "https://www.behindthename.com/name/dev"
+      }
+    ]
+  },
+  {
+    "name": "Mira",
+    "origin": "Sanskrit; Hindi, Marathi and other Indian usage",
+    "originalMeaning": "From Sanskrit mīra, meaning sea or ocean.",
+    "equivalents": [
+      {
+        "name": "Eärion",
+        "interpretation": "Son of the Sea",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "ëar",
+            "partOfSpeech": "n.",
+            "meaning": "sea, great sea",
+            "sources": [
+              {
+                "title": "Eldamo – ëar",
+                "url": "https://www.eldamo.org/content/words/word-1709219635.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-ion",
+            "partOfSpeech": "suf.",
+            "meaning": "son of, patronymic",
+            "sources": [
+              {
+                "title": "Eldamo – -ion",
+                "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A poetic personification of the sea, rather than a literal translation of the original name."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Mira",
+        "url": "https://www.behindthename.com/name/mira-1"
+      }
+    ]
+  },
+  {
+    "name": "Niamh",
+    "origin": "Irish, Irish Mythology",
+    "originalMeaning": "Bright.",
+    "equivalents": [
+      {
+        "name": "Calimiel",
+        "interpretation": "Daughter of Brightness",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "calima",
+            "partOfSpeech": "adj.",
+            "meaning": "bright, luminous",
+            "sources": [
+              {
+                "title": "Eldamo – calima",
+                "url": "https://www.eldamo.org/content/words/word-2383721897.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Neo-Quenya personal-name formation following the archive's Vanyiel model."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Niamh",
+        "url": "https://www.behindthename.com/name/niamh"
+      }
+    ]
+  },
+  {
+    "name": "Eira",
+    "origin": "Welsh",
+    "originalMeaning": "Snow.",
+    "equivalents": [
+      {
+        "name": "Lossiel",
+        "interpretation": "Daughter of Snow; Snow-maiden",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "lossë",
+            "partOfSpeech": "n.",
+            "meaning": "snow, fallen snow; snow-white, snowy",
+            "sources": [
+              {
+                "title": "Eldamo – lossë",
+                "url": "https://www.eldamo.org/content/words/word-2211665597.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Neo-Quenya personal-name formation."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Eira",
+        "url": "https://www.behindthename.com/name/eira-1"
+      }
+    ]
+  },
+  {
+    "name": "Cian",
+    "origin": "Irish, Irish Mythology, Old Irish",
+    "originalMeaning": "Ancient, enduring.",
+    "equivalents": [
+      {
+        "name": "Voronion",
+        "interpretation": "The Enduring One",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "voronda",
+            "partOfSpeech": "adj.",
+            "meaning": "faithful, steadfast, enduring",
+            "sources": [
+              {
+                "title": "Eldamo – voronda",
+                "url": "https://eldamo.org/content/words/word-1883685741.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-ion",
+            "partOfSpeech": "suf.",
+            "meaning": "son of, patronymic",
+            "sources": [
+              {
+                "title": "Eldamo – -ion",
+                "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+              }
+            ]
+          }
+        ],
+        "notes": "The interpretation emphasizes the 'enduring' element of the original meaning. The suffix gives the formation a masculine personal-name character."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Cian",
+        "url": "https://www.behindthename.com/name/cian"
+      }
+    ]
+  },
+  {
+    "name": "Rhiannon",
+    "origin": "Welsh, Welsh Mythology",
+    "originalMeaning": "Probably derived from a reconstructed Celtic name meaning great queen.",
+    "equivalents": [
+      {
+        "name": "Aratári",
+        "interpretation": "Noble Queen",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "arata",
+            "partOfSpeech": "adj.",
+            "meaning": "high, noble, exalted, lofty",
+            "sources": [
+              {
+                "title": "Eldamo – arata",
+                "url": "https://www.eldamo.org/content/word-indexes/words-q.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "tári",
+            "partOfSpeech": "n.",
+            "meaning": "queen",
+            "sources": [
+              {
+                "title": "Eldamo – tári",
+                "url": "https://www.eldamo.org/content/words/word-771124993.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A Neo-Quenya compound inspired by Tolkien's Elentári, 'Queen of the Stars'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Rhiannon",
+        "url": "https://www.behindthename.com/name/rhiannon"
+      }
+    ]
+  },
+  {
+    "name": "Freya",
+    "origin": "Old Norse; Norse Mythology",
+    "originalMeaning": "From Old Norse Freyja, meaning lady.",
+    "equivalents": [
+      {
+        "name": "Herimelda",
+        "interpretation": "Beloved Lady",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "#heri",
+            "partOfSpeech": "n.",
+            "meaning": "lady",
+            "sources": [
+              {
+                "title": "Eldamo – heri",
+                "url": "https://eldamo.org/content/words/word-3748571905.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "melda",
+            "partOfSpeech": "adj.",
+            "meaning": "dear, beloved",
+            "sources": [
+              {
+                "title": "Eldamo – melda",
+                "url": "https://eldamo.org/content/words/word-3417752301.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A poetic compound expanding the original meaning of 'lady' with the descriptive element 'beloved'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Freya",
+        "url": "https://www.behindthename.com/name/freya"
+      }
+    ]
+  },
+  {
+    "name": "Astrid",
+    "origin": "Scandinavian; Swedish, Norwegian, Danish",
+    "originalMeaning": "Modern form of Ástríðr, combining Old Norse elements meaning god and beautiful.",
+    "equivalents": [
+      {
+        "name": "Ainavanima",
+        "interpretation": "Holy Beauty; Divine Beauty",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "aina",
+            "partOfSpeech": "adj.",
+            "meaning": "holy, revered, numinous",
+            "sources": [
+              {
+                "title": "Eldamo – Ainu and related forms",
+                "url": "https://www.eldamo.org/content/words/word-2369702793.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "vanima",
+            "partOfSpeech": "adj.",
+            "meaning": "beautiful, fair",
+            "sources": [
+              {
+                "title": "Eldamo – vanima",
+                "url": "https://www.eldamo.org/content/words/word-3915000503.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A Neo-Quenya compound rendering the two elements of the Old Norse name."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Astrid",
+        "url": "https://www.behindthename.com/name/astrid"
+      }
+    ]
+  },
+  {
+    "name": "Soren",
+    "origin": "English; Danish origin",
+    "originalMeaning": "English form of Søren, which is the Danish form of Severinus.",
+    "equivalents": [
+      {
+        "name": "Sardion",
+        "interpretation": "The Stern One; The Firm One",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "sarda",
+            "partOfSpeech": "adj.",
+            "meaning": "hard, as stone",
+            "sources": [
+              {
+                "title": "Eldamo – Quenya word index",
+                "url": "https://www.eldamo.org/content/word-indexes/words-q.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-ion",
+            "partOfSpeech": "suf.",
+            "meaning": "son of, patronymic",
+            "sources": [
+              {
+                "title": "Eldamo – -ion",
+                "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+              }
+            ]
+          }
+        ],
+        "notes": "An interpretive Neo-Quenya formation based on the sense of firmness or severity associated with Severus. The name's derivation from Severinus is better established than a direct gloss of Soren as 'stern'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Soren",
+        "url": "https://www.behindthename.com/name/soren"
+      },
+      {
+        "title": "Behind the Name – Søren",
+        "url": "https://www.behindthename.com/name/so16ren"
+      },
+      {
+        "title": "Behind the Name – Severinus",
+        "url": "https://www.behindthename.com/name/severinus"
+      }
+    ]
+  },
+  {
+    "name": "Ansel",
+    "origin": "English; Germanic origin",
+    "originalMeaning": "English form derived from Anselm, whose elements mean god and helmet.",
+    "equivalents": [
+      {
+        "name": "Erucarma",
+        "interpretation": "God's Helm; Divine Protection",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "Eru",
+            "partOfSpeech": "n.",
+            "meaning": "The One, God",
+            "sources": [
+              {
+                "title": "Eldamo – Eru",
+                "url": "https://eldamo.org/content/words/word-3323631173.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "carma",
+            "partOfSpeech": "n.",
+            "meaning": "helm",
+            "sources": [
+              {
+                "title": "Eldamo – carma",
+                "url": "https://eldamo.org/content/words/word-1115019499.html"
+              }
+            ]
+          }
+        ],
+        "notes": "A Neo-Quenya compound. 'Divine protection' is the interpretive sense of the helm element, rather than its literal gloss."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Ansel",
+        "url": "https://www.behindthename.com/name/ansel"
+      },
+      {
+        "title": "Behind the Name – Anselm",
+        "url": "https://www.behindthename.com/name/anselm"
+      }
+    ]
+  },
+  {
+    "name": "Aisha",
+    "origin": "Arabic, Urdu, Hausa, Swahili",
+    "originalMeaning": "Living, alive.",
+    "equivalents": [
+      {
+        "name": "Coiriel",
+        "interpretation": "Daughter of Life; Living Maiden",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "coirëa",
+            "partOfSpeech": "adj.",
+            "meaning": "living",
+            "sources": [
+              {
+                "title": "Eldamo – coirëa",
+                "url": "https://www.eldamo.org/content/words/word-2923200645.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Neo-Quenya personal-name formation."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Aisha",
+        "url": "https://www.behindthename.com/name/aisha"
+      }
+    ]
+  },
+  {
+    "name": "Noor",
+    "origin": "Arabic, Urdu, Bengali, Malay, Indonesian",
+    "originalMeaning": "Alternate transcription of Arabic nūr, meaning light.",
+    "equivalents": [
+      {
+        "name": "Caliel",
+        "interpretation": "Daughter of Light",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "cala",
+            "partOfSpeech": "n.",
+            "meaning": "light",
+            "sources": [
+              {
+                "title": "Eldamo – cala",
+                "url": "https://eldamo.org/content/words/word-1827783683.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-iel",
+            "partOfSpeech": "suf.",
+            "meaning": "daughter of",
+            "sources": [
+              {
+                "title": "Eldamo – -iel",
+                "url": "https://www.eldamo.org/content/words/word-1576586721.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Neo-Quenya personal-name formation following the archive's Vanyiel model."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name – Noor",
+        "url": "https://www.behindthename.com/name/noor-1"
+      },
+      {
+        "title": "Behind the Name – Nur",
+        "url": "https://www.behindthename.com/name/nur"
+      }
+    ]
+  }
+]

@@ -3295,6 +3295,53 @@
         "nameOrigin": "https://www.behindthename.com/name/hannah",
         "quenyaLexicon": "https://eldamo.org/content/category-indexes/categories-q.html"
       }
+    },
+    {
+      "name": "Johannes",
+      "aliases": [
+        "Hannes"
+      ],
+      "origin": "Hebrew; from Yōḥānān (יוֹחָנָן), through Greek Ioannes and Latin Iohannes. German form of the name.",
+      "originalMeaning": "Yahweh is gracious; Yahweh has shown grace. God is gracious.",
+      "equivalents": [
+        {
+          "name": "Eruraino",
+          "interpretation": "God Is Gracious",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God, The One"
+            },
+            {
+              "language": "Q.",
+              "form": "raina",
+              "partOfSpeech": "adj.",
+              "meaning": "smiling, gracious"
+            },
+            {
+              "language": "Q.",
+              "form": "-o",
+              "partOfSpeech": "suf.",
+              "meaning": "masculine name ending"
+            }
+          ],
+          "sources": []
+        }
+      ],
+      "sources": [],
+      "eq.0.name": "Eruraino",
+      "eq.0.interpretation": "God Is Gracious",
+      "eq.0.components.0.form": "Eru",
+      "eq.0.components.0.partOfSpeech": "n.",
+      "eq.0.components.0.meaning": "God, The One",
+      "eq.0.components.1.form": "raina",
+      "eq.0.components.1.partOfSpeech": "adj.",
+      "eq.0.components.1.meaning": "smiling, gracious",
+      "eq.0.components.2.partOfSpeech": "suf.",
+      "eq.0.components.2.meaning": "masculine name ending",
+      "eq.0.components.2.form": "-o"
     }
   ]
 }

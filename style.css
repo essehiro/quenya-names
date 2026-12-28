@@ -720,3 +720,46 @@ textarea:focus-visible {
         font-size: 17px;
     }
 }
+
+/* SOURCE BUTTONS */
+
+.source-buttons {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    margin-left: 7px;
+    vertical-align: middle;
+}
+
+.source-button {
+    display: inline-block;
+    padding: 1px 8px;
+    border: 1px solid rgba(198, 169, 107, 0.45);
+    border-radius: 3px;
+    background: rgba(198, 169, 107, 0.08);
+    color: var(--gold-soft) !important;
+    font-size: 12px !important;
+    line-height: 1.6;
+    text-decoration: none !important;
+    transition: background 160ms ease, border-color 160ms ease;
+}
+
+.source-button:hover {
+    background: rgba(198, 169, 107, 0.2);
+    border-color: var(--gold);
+    color: #f0dfb8 !important;
+}
+
+.result-title-row,
+.equivalent-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.result-title-row h2,
+.equivalent-title-row h4 {
+    margin-right: 0;
+}

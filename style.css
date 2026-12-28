@@ -593,3 +593,130 @@ textarea:focus-visible {
         letter-spacing: 0.8px;
     }
 }
+
+
+/* Information pages */
+.info-main {
+    width: min(100% - 56px, 900px);
+    min-height: calc(100vh - 160px);
+    margin: 0 auto;
+    padding: 58px 0 84px;
+}
+
+.info-page {
+    max-width: 780px;
+}
+
+.info-page > .page-eyebrow {
+    margin: 0 0 7px;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+}
+
+.info-page > h1 {
+    margin: 0 0 8px;
+    color: var(--text);
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.page-lead {
+    max-width: 680px;
+    margin: 0 0 37px;
+    color: var(--muted);
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+.info-section {
+    margin: 0 0 31px;
+    padding: 0 0 25px;
+    border-bottom: 1px solid var(--line);
+}
+
+.info-section:last-child {
+    border-bottom: 0;
+}
+
+.info-section h2 {
+    margin: 0 0 10px;
+    color: var(--gold-soft);
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.info-section p,
+.info-section li {
+    color: #cbd3df;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.info-section p {
+    margin: 0 0 13px;
+}
+
+.info-section p:last-child {
+    margin-bottom: 0;
+}
+
+.info-section ul,
+.info-section ol {
+    padding-left: 25px;
+    margin: 8px 0 16px;
+}
+
+.info-section li {
+    padding-left: 3px;
+    margin: 3px 0;
+}
+
+.info-section strong {
+    color: #e4d5b3;
+    font-weight: 600;
+}
+
+.info-section em {
+    color: #e0d4b8;
+}
+
+.independence-note {
+    color: var(--muted) !important;
+    font-size: 16px !important;
+    font-style: italic;
+}
+
+@media (max-width: 900px) {
+    .info-main {
+        width: min(100% - 36px, 900px);
+        padding-top: 44px;
+    }
+}
+
+@media (max-width: 560px) {
+    .info-main {
+        width: calc(100% - 32px);
+        padding: 36px 0 58px;
+    }
+
+    .info-page > h1 {
+        font-size: 29px;
+    }
+
+    .page-lead {
+        font-size: 17px;
+        margin-bottom: 29px;
+    }
+
+    .info-section h2 {
+        font-size: 21px;
+    }
+
+    .info-section p,
+    .info-section li {
+        font-size: 17px;
+    }
+}

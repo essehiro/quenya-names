@@ -6327,6 +6327,734 @@
         "url": "https://www.behindthename.com/name/nur"
       }
     ]
+  },
+  {
+    "name": "Lucy",
+    "origin": "Latin; lux [light].",
+    "originalMeaning": "Light.",
+    "equivalents": [
+      {
+        "name": "Calimë",
+        "interpretation": "Bright One",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "calima",
+            "partOfSpeech": "adj.",
+            "meaning": "bright, luminous",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://www.eldamo.org/content/words/word-2383721897.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-ë",
+            "partOfSpeech": "suf.",
+            "meaning": "feminine ending",
+            "sources": []
+          }
+        ],
+        "notes": "New formation for this archive. calima 'bright' with the feminine ending -ë replacing the final -a."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Lucy (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/lucy"
+      }
+    ]
+  },
+  {
+    "name": "Dorothy",
+    "origin": "Greek; doron [gift] + theos [god].",
+    "originalMeaning": "Gift of God.",
+    "equivalents": [
+      {
+        "name": "Eruanna",
+        "interpretation": "God's Gift",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "eruanna",
+            "partOfSpeech": "n.",
+            "meaning": "God's gift, grace",
+            "sources": []
+          }
+        ],
+        "notes": "Attested Quenya word used as a personal name; not recorded as a name in this use."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Dorothy (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/dorothy"
+      }
+    ]
+  },
+  {
+    "name": "Irene",
+    "origin": "Greek; eirene [peace].",
+    "originalMeaning": "Peace.",
+    "equivalents": [
+      {
+        "name": "Sérewen",
+        "interpretation": "Maiden of Peace",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "sérë",
+            "partOfSpeech": "n.",
+            "meaning": "peace, rest",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://eldamo.org/content/words/word-4230435027.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-wen",
+            "partOfSpeech": "suf.",
+            "meaning": "maiden",
+            "sources": []
+          }
+        ],
+        "notes": "New formation for this archive. sérë 'peace' + -wen 'maiden'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Irene (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/irene"
+      }
+    ]
+  },
+  {
+    "name": "Stella",
+    "origin": "Latin; stella [star].",
+    "originalMeaning": "Star.",
+    "equivalents": [
+      {
+        "name": "Elenwë",
+        "interpretation": "Star Lady",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "Elenwë",
+            "partOfSpeech": "name",
+            "meaning": "wife of Turgon; contains elen 'star'",
+            "sources": []
+          }
+        ],
+        "notes": "Tolkien-attested personal name, proposed here as an equivalent."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Stella (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/stella"
+      }
+    ]
+  },
+  {
+    "name": "Flora",
+    "origin": "Latin; flos [flower].",
+    "originalMeaning": "Flower.",
+    "equivalents": [
+      {
+        "name": "Lótë",
+        "interpretation": "Flower",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "lótë",
+            "partOfSpeech": "n.",
+            "meaning": "flower, single blossom",
+            "sources": [
+              {
+                "title": "Eldamo – lótë",
+                "url": "https://www.eldamo.org/content/words/word-2634469607.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Attested Quenya word used as a personal name; not recorded as a name in this use."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Flora (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/flora"
+      }
+    ]
+  },
+  {
+    "name": "Marina",
+    "origin": "Latin; marinus [of the sea].",
+    "originalMeaning": "Of the sea.",
+    "equivalents": [
+      {
+        "name": "Eärwen",
+        "interpretation": "Sea Maiden",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "ëar",
+            "partOfSpeech": "n.",
+            "meaning": "sea, great sea",
+            "sources": [
+              {
+                "title": "Eldamo – ëar",
+                "url": "https://www.eldamo.org/content/words/word-1709219635.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-wen",
+            "partOfSpeech": "suf.",
+            "meaning": "maiden",
+            "sources": []
+          }
+        ],
+        "notes": "Tolkien-attested personal name, proposed here as an equivalent. Borne by the wife of Finarfin."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Marina (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/marina"
+      }
+    ]
+  },
+  {
+    "name": "Joy",
+    "origin": "English vocabulary name, from Old French joie.",
+    "originalMeaning": "Joy, happiness.",
+    "equivalents": [
+      {
+        "name": "Alassë",
+        "interpretation": "Joy",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "alassë",
+            "partOfSpeech": "n.",
+            "meaning": "happiness, joy, merriment",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://eldamo.org/content/words/word-3383391839.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Attested Quenya word used as a personal name; not recorded as a name in this use."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Joy (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/joy"
+      }
+    ]
+  },
+  {
+    "name": "Amanda",
+    "origin": "Latin; amanda [lovable, worthy of love].",
+    "originalMeaning": "Lovable.",
+    "equivalents": [
+      {
+        "name": "Melissë",
+        "interpretation": "Beloved One",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "melissë",
+            "partOfSpeech": "n.",
+            "meaning": "lover, dear one (feminine)",
+            "sources": []
+          }
+        ],
+        "notes": "Attested Quenya word used as a personal name; not recorded as a name in this use."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Amanda (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/amanda"
+      }
+    ]
+  },
+  {
+    "name": "Bella",
+    "origin": "Italian; bella [beautiful], also a short form of Isabella.",
+    "originalMeaning": "Beautiful.",
+    "equivalents": [
+      {
+        "name": "Vanimë",
+        "interpretation": "Beautiful One",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "Vanimë",
+            "partOfSpeech": "name",
+            "meaning": "Elvish name in Tolkien's genealogies, from vanima 'beautiful'",
+            "sources": []
+          }
+        ],
+        "notes": "Tolkien-attested personal name, proposed here as an equivalent."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Bella (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/bella"
+      }
+    ]
+  },
+  {
+    "name": "Regina",
+    "origin": "Latin; regina [queen].",
+    "originalMeaning": "Queen.",
+    "equivalents": [
+      {
+        "name": "Tári",
+        "interpretation": "Queen",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "tári",
+            "partOfSpeech": "n.",
+            "meaning": "queen",
+            "sources": [
+              {
+                "title": "Eldamo – tári",
+                "url": "https://www.eldamo.org/content/words/word-771124993.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Attested Quenya word used as a personal name; not recorded as a name in this use."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Regina (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/regina"
+      }
+    ]
+  },
+  {
+    "name": "Hope",
+    "origin": "English vocabulary name.",
+    "originalMeaning": "Hope.",
+    "equivalents": [
+      {
+        "name": "Estelwen",
+        "interpretation": "Maiden of Hope",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "estel",
+            "partOfSpeech": "n.",
+            "meaning": "hope, trust, faith",
+            "sources": [
+              {
+                "title": "Eldamo – estel",
+                "url": "https://eldamo.org/content/words/word-3298435681.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-wen",
+            "partOfSpeech": "suf.",
+            "meaning": "maiden",
+            "sources": []
+          }
+        ],
+        "notes": "New formation for this archive. estel 'hope' + -wen 'maiden'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Hope (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/hope"
+      }
+    ]
+  },
+  {
+    "name": "Vera",
+    "origin": "Slavic; vera [faith], also associated with Latin verus [true].",
+    "originalMeaning": "Faith.",
+    "equivalents": [
+      {
+        "name": "Vorondë",
+        "interpretation": "Faithful One",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "voronda",
+            "partOfSpeech": "adj.",
+            "meaning": "faithful, steadfast, enduring",
+            "sources": [
+              {
+                "title": "Eldamo – voronda",
+                "url": "https://eldamo.org/content/words/word-1883685741.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-ë",
+            "partOfSpeech": "suf.",
+            "meaning": "feminine ending",
+            "sources": []
+          }
+        ],
+        "notes": "New formation for this archive. voronda 'faithful' with the feminine ending -ë replacing the final -a."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Vera (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/vera"
+      }
+    ]
+  },
+  {
+    "name": "Blanche",
+    "origin": "French; blanche [white].",
+    "originalMeaning": "White, fair.",
+    "equivalents": [
+      {
+        "name": "Lossë",
+        "interpretation": "Snow-white",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "lossë",
+            "partOfSpeech": "n.",
+            "meaning": "snow, fallen snow; snow-white, snowy",
+            "sources": [
+              {
+                "title": "Eldamo – lossë",
+                "url": "https://www.eldamo.org/content/words/word-2211665597.html"
+              }
+            ]
+          }
+        ],
+        "notes": "Attested Quenya word used as a personal name; not recorded as a name in this use."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Blanche (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/blanche"
+      }
+    ]
+  },
+  {
+    "name": "Zora",
+    "origin": "Slavic; zora [dawn].",
+    "originalMeaning": "Dawn.",
+    "equivalents": [
+      {
+        "name": "Arinwen",
+        "interpretation": "Maiden of the Dawn",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "arin",
+            "partOfSpeech": "n.",
+            "meaning": "morning; dawn",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://eldamo.org/content/words/word-95332543.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-wen",
+            "partOfSpeech": "suf.",
+            "meaning": "maiden",
+            "sources": []
+          }
+        ],
+        "notes": "New formation for this archive. arin 'dawn' + -wen 'maiden'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Zora (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/zora"
+      }
+    ]
+  },
+  {
+    "name": "Constantine",
+    "origin": "Latin; constans [constant, steadfast].",
+    "originalMeaning": "Steadfast.",
+    "equivalents": [
+      {
+        "name": "Vorondo",
+        "interpretation": "The Steadfast One",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "voronda",
+            "partOfSpeech": "adj.",
+            "meaning": "faithful, steadfast, enduring",
+            "sources": [
+              {
+                "title": "Eldamo – voronda",
+                "url": "https://eldamo.org/content/words/word-1883685741.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-o",
+            "partOfSpeech": "masculine name-forming ending",
+            "meaning": "masculine name ending"
+          }
+        ],
+        "notes": "New formation for this archive. voronda 'faithful' with the masculine ending -o."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Constantine (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/constantine"
+      }
+    ]
+  },
+  {
+    "name": "Martin",
+    "origin": "Latin; Martinus, derived from Mars, god of war.",
+    "originalMeaning": "Of Mars, warlike.",
+    "equivalents": [
+      {
+        "name": "Ohtarion",
+        "interpretation": "Son of the Warrior",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "ohtar",
+            "partOfSpeech": "n.",
+            "meaning": "warrior",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://eldamo.org/content/words/word-1659068133.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-ion",
+            "partOfSpeech": "suf.",
+            "meaning": "son of, patronymic",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+              }
+            ]
+          }
+        ],
+        "notes": "New formation for this archive. ohtar 'warrior' + -ion 'son of'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Martin (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/martin"
+      }
+    ]
+  },
+  {
+    "name": "Leonard",
+    "origin": "Germanic; lewo [lion] + hard [brave, hardy].",
+    "originalMeaning": "Brave lion.",
+    "equivalents": [
+      {
+        "name": "Rávastaldo",
+        "interpretation": "Valiant Lion",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "rávë",
+            "partOfSpeech": "n.",
+            "meaning": "lion; poetic name-form shortened"
+          },
+          {
+            "language": "Q.",
+            "form": "astaldo",
+            "partOfSpeech": "adj.",
+            "meaning": "stalwart, brave",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://mail.eldamo.org/content/words/word-945930705.html"
+              }
+            ]
+          }
+        ],
+        "notes": "New formation for this archive. rávë 'lion' (shortened) + astaldo 'valiant'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Leonard (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/leonard"
+      }
+    ]
+  },
+  {
+    "name": "Amadeus",
+    "origin": "Latin; ama [love] + deus [god].",
+    "originalMeaning": "Love of God.",
+    "equivalents": [
+      {
+        "name": "Erundil",
+        "interpretation": "Friend of God",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "Eru",
+            "partOfSpeech": "n.",
+            "meaning": "God",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://eldamo.org/content/words/word-3323631173.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-(n)dil",
+            "partOfSpeech": "suf.",
+            "meaning": "friend, lover, one devoted to",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://eldamo.org/content/words/word-3404386397.html"
+              }
+            ]
+          }
+        ],
+        "notes": "New formation for this archive. Eru + -(n)dil 'friend, devoted to'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Amadeus (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/amadeus"
+      }
+    ]
+  },
+  {
+    "name": "Solomon",
+    "origin": "Hebrew; shalom [peace].",
+    "originalMeaning": "Peace.",
+    "equivalents": [
+      {
+        "name": "Rainion",
+        "interpretation": "Son of Peace",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "rainë",
+            "partOfSpeech": "n.",
+            "meaning": "peace, good will",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://eldamo.org/content/words/word-249436201.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-ion",
+            "partOfSpeech": "suf.",
+            "meaning": "son of, patronymic",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://www.eldamo.org/content/words/word-4167656007.html"
+              }
+            ]
+          }
+        ],
+        "notes": "New formation for this archive. rainë 'peace' + -ion 'son of'."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Solomon (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/solomon"
+      }
+    ]
+  },
+  {
+    "name": "Nathaniel",
+    "origin": "Hebrew; natan [to give] + El [God].",
+    "originalMeaning": "God has given.",
+    "equivalents": [
+      {
+        "name": "Eruanno",
+        "interpretation": "Gift of God",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "Eru",
+            "partOfSpeech": "n.",
+            "meaning": "God",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://eldamo.org/content/words/word-3323631173.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "anna",
+            "partOfSpeech": "n.",
+            "meaning": "gift",
+            "sources": [
+              {
+                "title": "Eldamo",
+                "url": "https://www.eldamo.org/content/words/word-3547079839.html"
+              }
+            ]
+          },
+          {
+            "language": "Q.",
+            "form": "-o",
+            "partOfSpeech": "masculine name-forming ending",
+            "meaning": "masculine name ending"
+          }
+        ],
+        "notes": "New formation for this archive. Eru + anna 'gift' + masculine -o. Caution: eruanno can also be read as 'of grace', the genitive of eruanna."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Behind the Name — Nathaniel (name origin and meaning)",
+        "url": "https://www.behindthename.com/name/nathaniel"
+      }
+    ]
   }
 ]
 }
